@@ -1,0 +1,617 @@
+2025-04-22 15:24:22,053 - INFO - ==================================================
+2025-04-22 15:24:22,053 - INFO - 修复版YouTube视频批量下载工具
+2025-04-22 15:24:22,053 - INFO - ==================================================
+2025-04-22 15:24:22,053 - INFO - 使用链接文件: C:\Users\DELL\Desktop\yt_download.txt
+2025-04-22 15:24:22,053 - INFO - 输出路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist
+2025-04-22 15:24:22,053 - INFO - 正在读取链接文件: C:\Users\DELL\Desktop\yt_download.txt
+2025-04-22 15:24:22,053 - INFO - 成功使用 utf-8 编码读取文件
+2025-04-22 15:24:22,054 - INFO - 处理第 1 行: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:24:22,054 - INFO - 成功提取视频ID: GnV78j8WDQg
+2025-04-22 15:24:22,054 - INFO - 处理第 2 行: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:24:22,054 - INFO - 成功提取视频ID: KvdiMj8ei7Q
+2025-04-22 15:24:22,054 - INFO - 处理第 3 行: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:24:22,054 - INFO - 成功提取视频ID: MZKKeKTa-cU
+2025-04-22 15:24:22,055 - INFO - 处理第 4 行: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: Ek8GuGdwGQQ
+2025-04-22 15:24:22,055 - INFO - 处理第 5 行: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: GuvOg7AaUkM
+2025-04-22 15:24:22,055 - INFO - 处理第 6 行: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: -My4X_OBNtI
+2025-04-22 15:24:22,055 - INFO - 处理第 7 行: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: joDtKv62V9c
+2025-04-22 15:24:22,055 - INFO - 处理第 8 行: https://www.youtube.com/watch?v=_XGb2LmLEnI
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: _XGb2LmLEnI
+2025-04-22 15:24:22,055 - INFO - 处理第 9 行: https://www.youtube.com/watch?v=WNsjYW8Zbc8
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: WNsjYW8Zbc8
+2025-04-22 15:24:22,055 - INFO - 处理第 10 行: https://www.youtube.com/watch?v=vi1JeWrIPeA
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: vi1JeWrIPeA
+2025-04-22 15:24:22,055 - INFO - 处理第 11 行: https://www.youtube.com/watch?v=qbfz9zmMsOw
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: qbfz9zmMsOw
+2025-04-22 15:24:22,055 - INFO - 处理第 12 行: https://www.youtube.com/watch?v=0TvngLPRKcA
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: 0TvngLPRKcA
+2025-04-22 15:24:22,055 - INFO - 处理第 13 行: https://www.youtube.com/watch?v=ymWhuMrZrrc
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: ymWhuMrZrrc
+2025-04-22 15:24:22,055 - INFO - 处理第 14 行: https://www.youtube.com/watch?v=QUlPom5e06U
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: QUlPom5e06U
+2025-04-22 15:24:22,055 - INFO - 处理第 15 行: https://www.youtube.com/watch?v=ntwE3zevJ8s
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: ntwE3zevJ8s
+2025-04-22 15:24:22,055 - INFO - 处理第 16 行: https://www.youtube.com/watch?v=l2zAsmvcdek
+2025-04-22 15:24:22,055 - INFO - 成功提取视频ID: l2zAsmvcdek
+2025-04-22 15:24:22,056 - INFO - 处理第 17 行: https://www.youtube.com/watch?v=loQVT0dTUU4
+2025-04-22 15:24:22,056 - INFO - 成功提取视频ID: loQVT0dTUU4
+2025-04-22 15:24:22,056 - INFO - 处理第 18 行: https://www.youtube.com/watch?v=cKTe8HBGoZc
+2025-04-22 15:24:22,056 - INFO - 成功提取视频ID: cKTe8HBGoZc
+2025-04-22 15:24:22,056 - INFO - 处理第 19 行: https://www.youtube.com/watch?v=er20nzbxU3Y
+2025-04-22 15:24:22,056 - INFO - 成功提取视频ID: er20nzbxU3Y
+2025-04-22 15:24:22,056 - INFO - 处理第 20 行: https://www.youtube.com/watch?v=uocX9n9PUCI
+2025-04-22 15:24:22,056 - INFO - 成功提取视频ID: uocX9n9PUCI
+2025-04-22 15:24:22,056 - INFO - 处理第 21 行: https://www.youtube.com/watch?v=FpnsDrKBGOE
+2025-04-22 15:24:22,056 - INFO - 成功提取视频ID: FpnsDrKBGOE
+2025-04-22 15:24:22,056 - INFO - 处理第 22 行: https://www.youtube.com/watch?v=p1VS_RQtp30
+2025-04-22 15:24:22,060 - INFO - 成功提取视频ID: p1VS_RQtp30
+2025-04-22 15:24:22,060 - INFO - 处理第 23 行: https://www.youtube.com/watch?v=xGWA90mAuBE
+2025-04-22 15:24:22,060 - INFO - 成功提取视频ID: xGWA90mAuBE
+2025-04-22 15:24:22,061 - INFO - 处理第 24 行: https://www.youtube.com/watch?v=WcW3JTQbhsw
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: WcW3JTQbhsw
+2025-04-22 15:24:22,061 - INFO - 处理第 25 行: https://www.youtube.com/watch?v=Cu6_4W_UlZQ
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: Cu6_4W_UlZQ
+2025-04-22 15:24:22,061 - INFO - 处理第 26 行: https://www.youtube.com/watch?v=i0mKW466OYQ
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: i0mKW466OYQ
+2025-04-22 15:24:22,061 - INFO - 处理第 27 行: https://www.youtube.com/watch?v=4F-ksoFQjd0
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: 4F-ksoFQjd0
+2025-04-22 15:24:22,061 - INFO - 处理第 28 行: https://www.youtube.com/watch?v=-gG__twM4Y0
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: -gG__twM4Y0
+2025-04-22 15:24:22,061 - INFO - 处理第 29 行: https://www.youtube.com/watch?v=S9HI0BGE8nI
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: S9HI0BGE8nI
+2025-04-22 15:24:22,061 - INFO - 处理第 30 行: https://www.youtube.com/watch?v=wI3XgRdpS1k
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: wI3XgRdpS1k
+2025-04-22 15:24:22,061 - INFO - 处理第 31 行: https://www.youtube.com/watch?v=HyWY--yo3kY
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: HyWY--yo3kY
+2025-04-22 15:24:22,061 - INFO - 处理第 32 行: https://www.youtube.com/watch?v=J3rv2PYNf_w
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: J3rv2PYNf_w
+2025-04-22 15:24:22,061 - INFO - 处理第 33 行: https://www.youtube.com/watch?v=t1Fy8wAq3N4
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: t1Fy8wAq3N4
+2025-04-22 15:24:22,061 - INFO - 处理第 34 行: https://www.youtube.com/watch?v=Mc84Qp6f_-U
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: Mc84Qp6f_-U
+2025-04-22 15:24:22,061 - INFO - 处理第 35 行: https://www.youtube.com/watch?v=33wT-Tea_hc
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: 33wT-Tea_hc
+2025-04-22 15:24:22,061 - INFO - 处理第 36 行: https://www.youtube.com/watch?v=jhppW3HfGRY
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: jhppW3HfGRY
+2025-04-22 15:24:22,061 - INFO - 处理第 37 行: https://www.youtube.com/watch?v=KmLcmmK_Pwc
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: KmLcmmK_Pwc
+2025-04-22 15:24:22,061 - INFO - 处理第 38 行: https://www.youtube.com/watch?v=aTrAhRkVqXE
+2025-04-22 15:24:22,061 - INFO - 成功提取视频ID: aTrAhRkVqXE
+2025-04-22 15:24:22,061 - INFO - 处理第 39 行: https://www.youtube.com/watch?v=4ykec6oZd-c
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: 4ykec6oZd-c
+2025-04-22 15:24:22,062 - INFO - 处理第 40 行: https://www.youtube.com/watch?v=NZX5H5AqfbM
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: NZX5H5AqfbM
+2025-04-22 15:24:22,062 - INFO - 处理第 41 行: https://www.youtube.com/watch?v=VKe9rYcJ66E
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: VKe9rYcJ66E
+2025-04-22 15:24:22,062 - INFO - 处理第 42 行: https://www.youtube.com/watch?v=jbAfqKpy_QU
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: jbAfqKpy_QU
+2025-04-22 15:24:22,062 - INFO - 处理第 43 行: https://www.youtube.com/watch?v=Nlpw7OnhPr8
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: Nlpw7OnhPr8
+2025-04-22 15:24:22,062 - INFO - 处理第 44 行: https://www.youtube.com/watch?v=191VRJ9kakg
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: 191VRJ9kakg
+2025-04-22 15:24:22,062 - INFO - 处理第 45 行: https://www.youtube.com/watch?v=9SBSYw0zUOg
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: 9SBSYw0zUOg
+2025-04-22 15:24:22,062 - INFO - 处理第 46 行: https://www.youtube.com/watch?v=bM1S9AioWyI
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: bM1S9AioWyI
+2025-04-22 15:24:22,062 - INFO - 处理第 47 行: https://www.youtube.com/watch?v=f5XQBTp2aKM
+2025-04-22 15:24:22,062 - INFO - 成功提取视频ID: f5XQBTp2aKM
+2025-04-22 15:24:22,076 - INFO - 处理第 48 行: https://www.youtube.com/watch?v=F0q71oZyrmg
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: F0q71oZyrmg
+2025-04-22 15:24:22,076 - INFO - 处理第 49 行: https://www.youtube.com/watch?v=ONhseB7mMgY
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: ONhseB7mMgY
+2025-04-22 15:24:22,076 - INFO - 处理第 50 行: https://www.youtube.com/watch?v=69vLPSNZ7wM
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: 69vLPSNZ7wM
+2025-04-22 15:24:22,076 - INFO - 处理第 51 行: https://www.youtube.com/watch?v=5p2B25cTU0I
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: 5p2B25cTU0I
+2025-04-22 15:24:22,076 - INFO - 处理第 52 行: https://www.youtube.com/watch?v=ioiS929NsYg
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: ioiS929NsYg
+2025-04-22 15:24:22,076 - INFO - 处理第 53 行: https://www.youtube.com/watch?v=muSRMClalEU
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: muSRMClalEU
+2025-04-22 15:24:22,076 - INFO - 处理第 54 行: https://www.youtube.com/watch?v=vkwL33FXWJE
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: vkwL33FXWJE
+2025-04-22 15:24:22,076 - INFO - 处理第 55 行: https://www.youtube.com/watch?v=GVFcGYD4Yl4
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: GVFcGYD4Yl4
+2025-04-22 15:24:22,076 - INFO - 处理第 56 行: https://www.youtube.com/watch?v=xY8X4k-Fyv8
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: xY8X4k-Fyv8
+2025-04-22 15:24:22,076 - INFO - 处理第 57 行: https://www.youtube.com/watch?v=AnbMBQQpwKk
+2025-04-22 15:24:22,076 - INFO - 成功提取视频ID: AnbMBQQpwKk
+2025-04-22 15:24:22,077 - INFO - 处理第 58 行: https://www.youtube.com/watch?v=CMFWACgUuZw
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: CMFWACgUuZw
+2025-04-22 15:24:22,077 - INFO - 处理第 59 行: https://www.youtube.com/watch?v=_p3nmSHeiO8
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: _p3nmSHeiO8
+2025-04-22 15:24:22,077 - INFO - 处理第 60 行: https://www.youtube.com/watch?v=uap3Cia_0nw
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: uap3Cia_0nw
+2025-04-22 15:24:22,077 - INFO - 处理第 61 行: https://www.youtube.com/watch?v=sGvBXfr1HfM
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: sGvBXfr1HfM
+2025-04-22 15:24:22,077 - INFO - 处理第 62 行: https://www.youtube.com/watch?v=bllPNWWx3mo
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: bllPNWWx3mo
+2025-04-22 15:24:22,077 - INFO - 处理第 63 行: https://www.youtube.com/watch?v=QxMmsWrYxcw
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: QxMmsWrYxcw
+2025-04-22 15:24:22,077 - INFO - 处理第 64 行: https://www.youtube.com/watch?v=YGdwjlY08yc
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: YGdwjlY08yc
+2025-04-22 15:24:22,077 - INFO - 处理第 65 行: https://www.youtube.com/watch?v=WwUDmEZiM5o
+2025-04-22 15:24:22,077 - INFO - 成功提取视频ID: WwUDmEZiM5o
+2025-04-22 15:24:22,078 - INFO - 处理第 66 行: https://www.youtube.com/watch?v=9FdameLbPAY
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: 9FdameLbPAY
+2025-04-22 15:24:22,078 - INFO - 处理第 67 行: https://www.youtube.com/watch?v=AgG7Wi6QjHY
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: AgG7Wi6QjHY
+2025-04-22 15:24:22,078 - INFO - 处理第 68 行: https://www.youtube.com/watch?v=H3kiAolu3MQ
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: H3kiAolu3MQ
+2025-04-22 15:24:22,078 - INFO - 处理第 69 行: https://www.youtube.com/watch?v=hXtYbpY18BI
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: hXtYbpY18BI
+2025-04-22 15:24:22,078 - INFO - 处理第 70 行: https://www.youtube.com/watch?v=MnctaPTWsPI
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: MnctaPTWsPI
+2025-04-22 15:24:22,078 - INFO - 处理第 71 行: https://www.youtube.com/watch?v=sUhfbHVa8yg
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: sUhfbHVa8yg
+2025-04-22 15:24:22,078 - INFO - 处理第 72 行: https://www.youtube.com/watch?v=ZnwiSFin_Hc
+2025-04-22 15:24:22,078 - INFO - 成功提取视频ID: ZnwiSFin_Hc
+2025-04-22 15:24:22,078 - INFO - 处理第 73 行: https://www.youtube.com/watch?v=9vX_Rsaaowg
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: 9vX_Rsaaowg
+2025-04-22 15:24:22,091 - INFO - 处理第 74 行: https://www.youtube.com/watch?v=xZID76mQ7ZA
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: xZID76mQ7ZA
+2025-04-22 15:24:22,091 - INFO - 处理第 75 行: https://www.youtube.com/watch?v=JAOKUj9wmYQ
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: JAOKUj9wmYQ
+2025-04-22 15:24:22,091 - INFO - 处理第 76 行: https://www.youtube.com/watch?v=nmLbGF8I1ns
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: nmLbGF8I1ns
+2025-04-22 15:24:22,091 - INFO - 处理第 77 行: https://www.youtube.com/watch?v=FbuRfjxhEJY
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: FbuRfjxhEJY
+2025-04-22 15:24:22,091 - INFO - 处理第 78 行: https://www.youtube.com/watch?v=u4-jvrJnckk
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: u4-jvrJnckk
+2025-04-22 15:24:22,091 - INFO - 处理第 79 行: https://www.youtube.com/watch?v=EmZvpxCYS1Q
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: EmZvpxCYS1Q
+2025-04-22 15:24:22,091 - INFO - 处理第 80 行: https://www.youtube.com/watch?v=CHDygYF9Mxc
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: CHDygYF9Mxc
+2025-04-22 15:24:22,091 - INFO - 处理第 81 行: https://www.youtube.com/watch?v=1dC5K4KyWvM
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: 1dC5K4KyWvM
+2025-04-22 15:24:22,091 - INFO - 处理第 82 行: https://www.youtube.com/watch?v=CcFmuBKg2eE
+2025-04-22 15:24:22,091 - INFO - 成功提取视频ID: CcFmuBKg2eE
+2025-04-22 15:24:22,091 - INFO - 处理第 83 行: https://www.youtube.com/watch?v=8QlzwU9E76I
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: 8QlzwU9E76I
+2025-04-22 15:24:22,092 - INFO - 处理第 84 行: https://www.youtube.com/watch?v=9A21mBVarso
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: 9A21mBVarso
+2025-04-22 15:24:22,092 - INFO - 处理第 85 行: https://www.youtube.com/watch?v=QE4ufQ8gQL8
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: QE4ufQ8gQL8
+2025-04-22 15:24:22,092 - INFO - 处理第 86 行: https://www.youtube.com/watch?v=XZ3ige2GZoo
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: XZ3ige2GZoo
+2025-04-22 15:24:22,092 - INFO - 处理第 87 行: https://www.youtube.com/watch?v=cwTLGqzHC_o
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: cwTLGqzHC_o
+2025-04-22 15:24:22,092 - INFO - 处理第 88 行: https://www.youtube.com/watch?v=s6xhPaPg4ws
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: s6xhPaPg4ws
+2025-04-22 15:24:22,092 - INFO - 处理第 89 行: https://www.youtube.com/watch?v=d-gZaPLoBek
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: d-gZaPLoBek
+2025-04-22 15:24:22,092 - INFO - 处理第 90 行: https://www.youtube.com/watch?v=GibrEB2S0Gk
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: GibrEB2S0Gk
+2025-04-22 15:24:22,092 - INFO - 处理第 91 行: https://www.youtube.com/watch?v=cJLVMiJJRws
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: cJLVMiJJRws
+2025-04-22 15:24:22,092 - INFO - 处理第 92 行: https://www.youtube.com/watch?v=yhII6boRhZM
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: yhII6boRhZM
+2025-04-22 15:24:22,092 - INFO - 处理第 93 行: https://www.youtube.com/watch?v=bfN9RerPSyI
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: bfN9RerPSyI
+2025-04-22 15:24:22,092 - INFO - 处理第 94 行: https://www.youtube.com/watch?v=x7Ek-LQYDCU
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: x7Ek-LQYDCU
+2025-04-22 15:24:22,092 - INFO - 处理第 95 行: https://www.youtube.com/watch?v=4PM9m3rotMo
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: 4PM9m3rotMo
+2025-04-22 15:24:22,092 - INFO - 处理第 96 行: https://www.youtube.com/watch?v=uesDiLWHViI
+2025-04-22 15:24:22,092 - INFO - 成功提取视频ID: uesDiLWHViI
+2025-04-22 15:24:22,092 - INFO - 处理第 97 行: https://www.youtube.com/watch?v=T_dVFA6iXtM
+2025-04-22 15:24:22,093 - INFO - 成功提取视频ID: T_dVFA6iXtM
+2025-04-22 15:24:22,093 - INFO - 处理第 98 行: https://www.youtube.com/watch?v=6QkRBn4RJqw
+2025-04-22 15:24:22,093 - INFO - 成功提取视频ID: 6QkRBn4RJqw
+2025-04-22 15:24:22,106 - INFO - 处理第 99 行: https://www.youtube.com/watch?v=wB_P40aMeqc
+2025-04-22 15:24:22,106 - INFO - 成功提取视频ID: wB_P40aMeqc
+2025-04-22 15:24:22,106 - INFO - 处理第 100 行: https://www.youtube.com/watch?v=ntpkq2N4VZs
+2025-04-22 15:24:22,106 - INFO - 成功提取视频ID: ntpkq2N4VZs
+2025-04-22 15:24:22,106 - INFO - 处理第 101 行: https://www.youtube.com/watch?v=JjvUV5xbO8U
+2025-04-22 15:24:22,106 - INFO - 成功提取视频ID: JjvUV5xbO8U
+2025-04-22 15:24:22,107 - INFO - 处理第 102 行: https://www.youtube.com/watch?v=LnsJbrXD4bw
+2025-04-22 15:24:22,107 - INFO - 成功提取视频ID: LnsJbrXD4bw
+2025-04-22 15:24:22,107 - INFO - 处理第 103 行: https://www.youtube.com/watch?v=Qzgx-bE4s-o
+2025-04-22 15:24:22,107 - INFO - 成功提取视频ID: Qzgx-bE4s-o
+2025-04-22 15:24:22,107 - INFO - 处理第 104 行: https://www.youtube.com/watch?v=1CSjMwEwPx4
+2025-04-22 15:24:22,107 - INFO - 成功提取视频ID: 1CSjMwEwPx4
+2025-04-22 15:24:22,107 - INFO - 处理第 105 行: https://www.youtube.com/watch?v=-epVPn9NUJ4
+2025-04-22 15:24:22,107 - INFO - 成功提取视频ID: -epVPn9NUJ4
+2025-04-22 15:24:22,107 - INFO - 共找到 105 个有效链接
+2025-04-22 15:24:22,107 - INFO - 使用已存在的cookies文件: youtube_cookies.txt
+2025-04-22 15:24:22,107 - INFO - 加载了 105 个下载任务
+2025-04-22 15:24:22,107 - INFO - 输出路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist
+2025-04-22 15:24:22,107 - INFO - ==================================================
+2025-04-22 15:24:22,107 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:24:22,107 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:24:22,107 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:24:22,107 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:24:22,109 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:24:22,110 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:24:22,110 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36 --limit-rate 1M
+2025-04-22 15:24:22,110 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:24:32,363 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:24:32,363 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:24:32,363 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:24:32,363 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:24:32,363 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:24:32,364 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:24:32,364 - INFO - 第 1 次重试, 等待 19.6 秒...
+2025-04-22 15:24:51,971 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:24:51,973 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GnV78j8WDQg\\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part"
+2025-04-22 15:24:51,973 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:24:51,973 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:25:05,736 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:25:05,736 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:25:05,737 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:25:05,737 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:25:05,737 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:25:05,738 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:25:05,738 - INFO - 第 2 次重试, 等待 29.6 秒...
+2025-04-22 15:25:35,329 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:25:35,330 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GnV78j8WDQg\\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part"
+2025-04-22 15:25:35,330 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:25:35,330 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:25:48,766 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:25:48,766 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:25:48,766 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:25:48,766 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:25:48,766 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:25:48,767 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:25:48,767 - INFO - 第 3 次重试, 等待 39.5 秒...
+2025-04-22 15:26:28,310 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:26:28,311 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GnV78j8WDQg\\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part"
+2025-04-22 15:26:28,311 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:26:28,311 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:26:40,087 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:26:40,087 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:26:40,087 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:26:40,087 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:26:40,088 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:26:40,088 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:26:40,088 - INFO - 第 4 次重试, 等待 49.9 秒...
+2025-04-22 15:27:30,041 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:27:30,042 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GnV78j8WDQg\\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part"
+2025-04-22 15:27:30,043 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:27:30,043 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:27:38,753 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:27:38,753 - INFO - 
+▶ 开始处理任务 1/105
+2025-04-22 15:27:38,753 - INFO - 标题: video_GnV78j8WDQg
+2025-04-22 15:27:38,753 - INFO - 视频ID: GnV78j8WDQg
+2025-04-22 15:27:38,753 - INFO - URL: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:27:38,754 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg
+2025-04-22 15:27:38,754 - INFO - 第 5 次重试, 等待 57.2 秒...
+2025-04-22 15:28:35,936 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:28:35,936 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GnV78j8WDQg\\GnV78j8WDQg_Hans Zimmer - Chevaliers de Sangreal The DaVinci Code- Cover by Panfili&Friends.f399.mp4.part"
+2025-04-22 15:28:35,937 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GnV78j8WDQg -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GnV78j8WDQg\GnV78j8WDQg_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:28:35,937 - INFO - 开始下载: https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:28:47,578 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:28:47,578 - ERROR - ❌ 下载失败 (异常): https://www.youtube.com/watch?v=GnV78j8WDQg
+2025-04-22 15:28:47,580 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:28:47,580 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:28:47,580 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:28:47,580 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:28:47,583 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:28:47,583 - INFO - 任务间隔等待 3.7 秒...
+2025-04-22 15:28:51,298 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:28:51,298 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M
+2025-04-22 15:28:51,298 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:29:09,796 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:29:09,797 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:29:09,797 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:29:09,797 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:29:09,797 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:29:09,797 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:29:09,797 - INFO - 第 1 次重试, 等待 19.3 秒...
+2025-04-22 15:29:29,114 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:29:29,115 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_KvdiMj8ei7Q\\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:29:29,115 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:29:29,115 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:29:37,746 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:29:37,746 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:29:37,746 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:29:37,746 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:29:37,747 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:29:37,747 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:29:37,747 - INFO - 第 2 次重试, 等待 27.5 秒...
+2025-04-22 15:30:05,225 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:30:05,227 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_KvdiMj8ei7Q\\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:30:05,227 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:30:05,227 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:30:21,154 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:30:21,154 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:30:21,154 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:30:21,155 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:30:21,155 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:30:21,155 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:30:21,155 - INFO - 第 3 次重试, 等待 37.7 秒...
+2025-04-22 15:30:58,851 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:30:58,852 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_KvdiMj8ei7Q\\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:30:58,852 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:30:58,852 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:31:15,520 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:31:15,520 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:31:15,520 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:31:15,520 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:31:15,520 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:31:15,521 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:31:15,521 - INFO - 第 4 次重试, 等待 49.7 秒...
+2025-04-22 15:32:05,187 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:32:05,188 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_KvdiMj8ei7Q\\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:32:05,188 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:32:05,188 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:32:27,240 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:32:27,240 - INFO - 
+▶ 开始处理任务 2/105
+2025-04-22 15:32:27,241 - INFO - 标题: video_KvdiMj8ei7Q
+2025-04-22 15:32:27,241 - INFO - 视频ID: KvdiMj8ei7Q
+2025-04-22 15:32:27,241 - INFO - URL: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:32:27,241 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q
+2025-04-22 15:32:27,241 - INFO - 第 5 次重试, 等待 59.8 秒...
+2025-04-22 15:33:27,063 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:33:27,063 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_KvdiMj8ei7Q\\KvdiMj8ei7Q_Hans Zimmer - Pirates of the Caribbean Medley - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:33:27,064 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=KvdiMj8ei7Q -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_KvdiMj8ei7Q\KvdiMj8ei7Q_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:33:27,064 - INFO - 开始下载: https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:33:41,057 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:33:41,057 - ERROR - ❌ 下载失败 (异常): https://www.youtube.com/watch?v=KvdiMj8ei7Q
+2025-04-22 15:33:41,058 - INFO - 
+▶ 开始处理任务 3/105
+2025-04-22 15:33:41,058 - INFO - 标题: video_MZKKeKTa-cU
+2025-04-22 15:33:41,058 - INFO - 视频ID: MZKKeKTa-cU
+2025-04-22 15:33:41,058 - INFO - URL: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:33:41,061 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU
+2025-04-22 15:33:41,062 - INFO - 任务间隔等待 5.0 秒...
+2025-04-22 15:33:46,044 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:33:46,044 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=MZKKeKTa-cU -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU\MZKKeKTa-cU_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36 --limit-rate 1M
+2025-04-22 15:33:46,045 - INFO - 开始下载: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:33:55,566 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:33:55,566 - INFO - 
+▶ 开始处理任务 3/105
+2025-04-22 15:33:55,566 - INFO - 标题: video_MZKKeKTa-cU
+2025-04-22 15:33:55,566 - INFO - 视频ID: MZKKeKTa-cU
+2025-04-22 15:33:55,566 - INFO - URL: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:33:55,567 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU
+2025-04-22 15:33:55,567 - INFO - 第 1 次重试, 等待 17.9 秒...
+2025-04-22 15:34:13,442 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:34:13,443 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU\MZKKeKTa-cU_Ave Maria - Gounod⧸Bach - Meditation - Violin.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_MZKKeKTa-cU\\MZKKeKTa-cU_Ave Maria - Gounod⧸Bach - Meditation - Violin.f399.mp4.part"
+2025-04-22 15:34:13,443 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=MZKKeKTa-cU -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU\MZKKeKTa-cU_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:34:13,444 - INFO - 开始下载: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:34:23,539 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:34:23,539 - INFO - 
+▶ 开始处理任务 3/105
+2025-04-22 15:34:23,539 - INFO - 标题: video_MZKKeKTa-cU
+2025-04-22 15:34:23,539 - INFO - 视频ID: MZKKeKTa-cU
+2025-04-22 15:34:23,539 - INFO - URL: https://www.youtube.com/watch?v=MZKKeKTa-cU
+2025-04-22 15:34:23,540 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_MZKKeKTa-cU
+2025-04-22 15:34:23,541 - INFO - ✅ 视频已存在且有效: MZKKeKTa-cU_Ave Maria - Gounod⧸Bach - Meditation - Violin.f399.mp4
+2025-04-22 15:34:23,541 - INFO - 
+▶ 开始处理任务 4/105
+2025-04-22 15:34:23,541 - INFO - 标题: video_Ek8GuGdwGQQ
+2025-04-22 15:34:23,541 - INFO - 视频ID: Ek8GuGdwGQQ
+2025-04-22 15:34:23,541 - INFO - URL: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:34:23,544 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_Ek8GuGdwGQQ
+2025-04-22 15:34:23,544 - INFO - 任务间隔等待 4.0 秒...
+2025-04-22 15:34:27,571 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:34:27,572 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=Ek8GuGdwGQQ -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_Ek8GuGdwGQQ\Ek8GuGdwGQQ_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M
+2025-04-22 15:34:27,573 - INFO - 开始下载: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:34:37,079 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:34:37,079 - INFO - 
+▶ 开始处理任务 4/105
+2025-04-22 15:34:37,079 - INFO - 标题: video_Ek8GuGdwGQQ
+2025-04-22 15:34:37,079 - INFO - 视频ID: Ek8GuGdwGQQ
+2025-04-22 15:34:37,080 - INFO - URL: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:34:37,080 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_Ek8GuGdwGQQ
+2025-04-22 15:34:37,080 - INFO - 第 1 次重试, 等待 19.3 秒...
+2025-04-22 15:34:56,395 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:34:56,395 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=Ek8GuGdwGQQ -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_Ek8GuGdwGQQ\Ek8GuGdwGQQ_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:34:56,395 - INFO - 开始下载: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:35:04,340 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 18: illegal multibyte sequence
+2025-04-22 15:35:04,341 - INFO - 
+▶ 开始处理任务 4/105
+2025-04-22 15:35:04,341 - INFO - 标题: video_Ek8GuGdwGQQ
+2025-04-22 15:35:04,341 - INFO - 视频ID: Ek8GuGdwGQQ
+2025-04-22 15:35:04,341 - INFO - URL: https://www.youtube.com/watch?v=Ek8GuGdwGQQ
+2025-04-22 15:35:04,341 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_Ek8GuGdwGQQ
+2025-04-22 15:35:04,341 - INFO - ✅ 视频已存在且有效: Ek8GuGdwGQQ_A Turkish Couple Arguing.mp4
+2025-04-22 15:35:04,342 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:35:04,342 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:35:04,342 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:35:04,342 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:35:04,348 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:35:04,349 - INFO - 任务间隔等待 5.9 秒...
+2025-04-22 15:35:10,218 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:35:10,218 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M
+2025-04-22 15:35:10,218 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:35:22,863 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:35:22,863 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:35:22,863 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:35:22,863 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:35:22,863 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:35:22,864 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:35:22,864 - INFO - 第 1 次重试, 等待 18.4 秒...
+2025-04-22 15:35:41,274 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:35:41,275 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GuvOg7AaUkM\\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:35:41,275 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:35:41,275 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:35:49,991 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:35:49,991 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:35:49,991 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:35:49,991 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:35:49,992 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:35:49,992 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:35:49,992 - INFO - 第 2 次重试, 等待 29.1 秒...
+2025-04-22 15:36:19,091 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:36:19,091 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GuvOg7AaUkM\\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:36:19,091 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:36:19,092 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:36:31,015 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:36:31,015 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:36:31,016 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:36:31,016 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:36:31,016 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:36:31,016 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:36:31,016 - INFO - 第 3 次重试, 等待 39.7 秒...
+2025-04-22 15:37:10,676 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:37:10,676 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GuvOg7AaUkM\\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:37:10,677 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:37:10,677 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:37:22,680 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:37:22,680 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:37:22,680 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:37:22,680 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:37:22,680 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:37:22,681 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:37:22,681 - INFO - 第 4 次重试, 等待 46.8 秒...
+2025-04-22 15:38:09,458 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:38:09,459 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GuvOg7AaUkM\\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:38:09,460 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:38:09,460 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:38:22,944 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:38:22,944 - INFO - 
+▶ 开始处理任务 5/105
+2025-04-22 15:38:22,944 - INFO - 标题: video_GuvOg7AaUkM
+2025-04-22 15:38:22,944 - INFO - 视频ID: GuvOg7AaUkM
+2025-04-22 15:38:22,944 - INFO - URL: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:38:22,945 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM
+2025-04-22 15:38:22,946 - INFO - 第 5 次重试, 等待 58.2 秒...
+2025-04-22 15:39:21,182 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:39:21,183 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_GuvOg7AaUkM\\GuvOg7AaUkM_Hans Zimmer - The Da Vinci Code - Hans Zimmer Live - Köln - 28.04.2016.f399.mp4.part"
+2025-04-22 15:39:21,183 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=GuvOg7AaUkM -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_GuvOg7AaUkM\GuvOg7AaUkM_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:39:21,183 - INFO - 开始下载: https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:39:29,707 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:39:29,707 - ERROR - ❌ 下载失败 (异常): https://www.youtube.com/watch?v=GuvOg7AaUkM
+2025-04-22 15:39:29,708 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:39:29,708 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:39:29,708 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:39:29,708 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:39:29,799 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:39:29,799 - INFO - 任务间隔等待 6.1 秒...
+2025-04-22 15:39:35,913 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:39:35,914 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M
+2025-04-22 15:39:35,914 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:39:49,146 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:39:49,146 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:39:49,146 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:39:49,146 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:39:49,146 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:39:49,147 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:39:49,147 - INFO - 第 1 次重试, 等待 19.8 秒...
+2025-04-22 15:40:08,980 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:40:08,981 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_Pablo de Sarasate  - Zigeunerweisen Gypsy Airs Melodii Lautaresti.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_-My4X_OBNtI\\-My4X_OBNtI_Pablo de Sarasate  - Zigeunerweisen Gypsy Airs Melodii Lautaresti.f399.mp4.part"
+2025-04-22 15:40:08,981 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:40:08,981 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:41:18,493 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:41:18,493 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:41:18,493 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:41:18,494 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:41:18,494 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:41:18,494 - INFO - 第 2 次重试, 等待 27.8 秒...
+2025-04-22 15:41:46,346 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:41:46,357 - INFO - 已删除部分下载文件: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_Pablo de Sarasate  - Zigeunerweisen Gypsy Airs Melodii Lautaresti.f399.mp4.part
+2025-04-22 15:41:46,357 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:41:46,357 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:42:56,538 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:42:56,538 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:42:56,538 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:42:56,539 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:42:56,539 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:42:56,539 - INFO - 第 3 次重试, 等待 39.7 秒...
+2025-04-22 15:43:36,219 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:43:36,219 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:43:36,219 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:44:45,912 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:44:45,913 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:44:45,913 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:44:45,913 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:44:45,913 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:44:45,913 - INFO - 第 4 次重试, 等待 47.4 秒...
+2025-04-22 15:45:33,338 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:45:33,338 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:45:33,338 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:45:42,502 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:45:42,502 - INFO - 
+▶ 开始处理任务 6/105
+2025-04-22 15:45:42,502 - INFO - 标题: video_-My4X_OBNtI
+2025-04-22 15:45:42,502 - INFO - 视频ID: -My4X_OBNtI
+2025-04-22 15:45:42,502 - INFO - URL: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:45:42,503 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI
+2025-04-22 15:45:42,503 - INFO - 第 5 次重试, 等待 58.4 秒...
+2025-04-22 15:46:40,946 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:46:40,947 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_Pablo de Sarasate  - Zigeunerweisen Gypsy Airs Melodii Lautaresti.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_-My4X_OBNtI\\-My4X_OBNtI_Pablo de Sarasate  - Zigeunerweisen Gypsy Airs Melodii Lautaresti.f399.mp4.part"
+2025-04-22 15:46:40,947 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=-My4X_OBNtI -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_-My4X_OBNtI\-My4X_OBNtI_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:46:40,947 - INFO - 开始下载: https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:46:50,228 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:46:50,228 - ERROR - ❌ 下载失败 (异常): https://www.youtube.com/watch?v=-My4X_OBNtI
+2025-04-22 15:46:50,229 - INFO - 
+▶ 开始处理任务 7/105
+2025-04-22 15:46:50,229 - INFO - 标题: video_joDtKv62V9c
+2025-04-22 15:46:50,229 - INFO - 视频ID: joDtKv62V9c
+2025-04-22 15:46:50,229 - INFO - URL: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:46:50,231 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c
+2025-04-22 15:46:50,231 - INFO - 任务间隔等待 4.5 秒...
+2025-04-22 15:46:54,716 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:46:54,717 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=joDtKv62V9c -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPhone; CPU iPhone OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M
+2025-04-22 15:46:54,717 - INFO - 开始下载: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:47:05,882 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:47:05,882 - INFO - 
+▶ 开始处理任务 7/105
+2025-04-22 15:47:05,882 - INFO - 标题: video_joDtKv62V9c
+2025-04-22 15:47:05,882 - INFO - 视频ID: joDtKv62V9c
+2025-04-22 15:47:05,883 - INFO - URL: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:47:05,883 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c
+2025-04-22 15:47:05,883 - INFO - 第 1 次重试, 等待 17.9 秒...
+2025-04-22 15:47:23,768 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:47:23,769 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_joDtKv62V9c\\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part"
+2025-04-22 15:47:23,770 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=joDtKv62V9c -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (iPad; CPU OS 14_4_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.3 Mobile/15E148 Safari/604.1 --limit-rate 1M --no-continue
+2025-04-22 15:47:23,770 - INFO - 开始下载: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:47:35,399 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:47:35,399 - INFO - 
+▶ 开始处理任务 7/105
+2025-04-22 15:47:35,400 - INFO - 标题: video_joDtKv62V9c
+2025-04-22 15:47:35,400 - INFO - 视频ID: joDtKv62V9c
+2025-04-22 15:47:35,400 - INFO - URL: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:47:35,401 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c
+2025-04-22 15:47:35,401 - INFO - 第 2 次重试, 等待 29.9 秒...
+2025-04-22 15:48:05,293 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:48:05,293 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_joDtKv62V9c\\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part"
+2025-04-22 15:48:05,294 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=joDtKv62V9c -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:48:05,294 - INFO - 开始下载: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:48:14,110 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:48:14,111 - INFO - 
+▶ 开始处理任务 7/105
+2025-04-22 15:48:14,111 - INFO - 标题: video_joDtKv62V9c
+2025-04-22 15:48:14,111 - INFO - 视频ID: joDtKv62V9c
+2025-04-22 15:48:14,111 - INFO - URL: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:48:14,111 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c
+2025-04-22 15:48:14,112 - INFO - 第 3 次重试, 等待 36.6 秒...
+2025-04-22 15:48:50,768 - INFO - 使用cookies文件: D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt
+2025-04-22 15:48:50,769 - WARNING - 无法删除文件 F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: "F:\\原始数据未处理\\音效视频\\乐器\\RusandaPanfili\\Rusanda's Playlist\\video_joDtKv62V9c\\joDtKv62V9c_DOCUMENTAR Lăutarii din Clejani - povestea ultimei generații.f399.mp4.part"
+2025-04-22 15:48:50,769 - INFO - 执行命令: yt-dlp https://www.youtube.com/watch?v=joDtKv62V9c -f bestvideo[height<=1080][ext=mp4]+bestaudio[ext=m4a]/best[height<=1080][ext=mp4]/best[ext=mp4]/best -o F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c\joDtKv62V9c_%(title)s.%(ext)s --merge-output-format mp4 --no-playlist --no-mtime --geo-bypass --ignore-errors --no-warnings --progress --console-title --retries 3 --fragment-retries 10 --retry-sleep 5 --cookies D:\PycharmProjects\pythonProject\youtube\yt_cookies.txt --user-agent Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 --limit-rate 1M --no-continue
+2025-04-22 15:48:50,769 - INFO - 开始下载: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:48:59,276 - ERROR - 下载过程出错: 'gbk' codec can't decode byte 0xa7 in position 31: illegal multibyte sequence
+2025-04-22 15:48:59,276 - INFO - 
+▶ 开始处理任务 7/105
+2025-04-22 15:48:59,276 - INFO - 标题: video_joDtKv62V9c
+2025-04-22 15:48:59,276 - INFO - 视频ID: joDtKv62V9c
+2025-04-22 15:48:59,276 - INFO - URL: https://www.youtube.com/watch?v=joDtKv62V9c
+2025-04-22 15:48:59,277 - INFO - 保存路径: F:\原始数据未处理\音效视频\乐器\RusandaPanfili\Rusanda's Playlist\video_joDtKv62V9c
+2025-04-22 15:48:59,277 - INFO - 第 4 次重试, 等待 48.0 秒...

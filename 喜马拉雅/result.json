@@ -1,0 +1,30 @@
+{
+  "grand_total_seconds": 2018936.131160002,
+  "grand_total_hours": 560.8155919888894,
+  "folders": {
+    "0718转写完数据处理中": {
+      "total_duration_seconds": 1009468.065580001,
+      "total_duration_hours": 280.4077959944447
+    },
+    "健康": {
+      "total_duration_seconds": 239283.77583600007,
+      "total_duration_hours": 66.46771551000002
+    },
+    "娱乐": {
+      "total_duration_seconds": 176817.68113300015,
+      "total_duration_hours": 49.116022536944485
+    },
+    "教育": {
+      "total_duration_seconds": 384557.91042800073,
+      "total_duration_hours": 106.82164178555576
+    },
+    "汽车": {
+      "total_duration_seconds": 129385.49099499999,
+      "total_duration_hours": 35.94041416527777
+    },
+    "法律": {
+      "total_duration_seconds": 79423.20718799999,
+      "total_duration_hours": 22.062001996666663
+    }
+  }
+}

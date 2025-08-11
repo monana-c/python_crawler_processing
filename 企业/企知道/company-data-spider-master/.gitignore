@@ -1,0 +1,5 @@
+./.venv
+./src/validation_logs/
+./src/monitor.log
+./src/logs/
+./src/data/
