@@ -1,0 +1,240 @@
+2024-12-19 17:05:40,055 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:40,056 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:40,060 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:40,060 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:40,062 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:42,318 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:42,321 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:42,322 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:42,324 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:42,325 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:42,325 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:42,930 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:42,931 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:42,948 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:42,956 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:42,956 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:42,956 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:43,992 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:43,998 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:43,999 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:44,008 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:44,009 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:44,009 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:53,054 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:53,057 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:53,057 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:53,059 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:53,059 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:53,059 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:55,031 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:55,035 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:55,035 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:55,037 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:55,038 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:55,038 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:55,551 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:55,551 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:55,552 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:55,553 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:55,553 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:55,553 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:58,235 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:05:58,237 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:58,237 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:58,239 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:05:58,254 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:05:58,254 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:00,802 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:00,807 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:00,807 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:00,809 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:00,811 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:00,811 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:04,588 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:04,591 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:04,591 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:04,593 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:04,593 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:04,593 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:11,424 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:11,429 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:11,429 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:11,431 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:11,431 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:11,431 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:19,179 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:19,182 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:19,182 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:19,184 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:19,184 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:19,184 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:26,190 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:26,193 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:26,193 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:26,195 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:26,217 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:26,217 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:36,454 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:36,456 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:36,456 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:36,458 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:36,458 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:36,458 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:37,346 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:37,347 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:37,347 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:37,349 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:37,349 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:37,349 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:39,161 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:39,163 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:39,163 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:39,165 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:39,165 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:39,165 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:42,165 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:42,167 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:42,168 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:42,169 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:42,193 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:42,193 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:44,265 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:44,267 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:44,267 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:44,269 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:44,270 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:44,270 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:51,325 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:51,327 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:51,327 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:51,329 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:51,329 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:51,329 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:53,199 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:53,203 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:53,219 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:53,222 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:53,223 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:53,223 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:55,109 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:55,114 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:55,115 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:55,117 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:55,117 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:55,117 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:57,304 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:06:57,311 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:57,311 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:57,313 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:06:57,313 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:06:57,313 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:03,412 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:03,416 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:03,416 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:03,417 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:03,418 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:03,418 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:05,266 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:05,268 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:05,268 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:05,270 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:05,270 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:05,270 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:05,655 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:05,656 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:05,657 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:05,658 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:05,658 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:05,659 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:06,269 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:06,270 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:06,270 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:06,272 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:06,272 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:06,273 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:08,743 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:08,744 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:08,744 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:08,746 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:08,746 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:08,746 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:15,160 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:15,165 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:15,165 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:15,167 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:15,192 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:15,192 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:18,932 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:18,934 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:18,934 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:18,936 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:18,937 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:18,937 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:25,940 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:25,946 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:25,947 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:25,950 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:25,950 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:25,950 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:26,468 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:26,469 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:26,486 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:26,488 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:26,489 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:26,489 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:28,279 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:28,283 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:28,283 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:28,285 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:28,285 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:28,285 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:29,030 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:29,031 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:29,031 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:29,033 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:29,033 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:29,034 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:31,088 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:31,092 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:31,093 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:31,094 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:31,095 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:31,095 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:31,403 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:31,404 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:31,428 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:31,431 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:31,432 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:31,432 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:33,461 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:33,463 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:33,463 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:33,465 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:33,465 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:33,465 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:33,933 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:33,934 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:33,935 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:33,936 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:33,937 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:33,937 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:34,376 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:34,378 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:34,378 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:34,380 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:34,380 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:34,380 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:36,173 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:36,176 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:36,176 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:36,178 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:36,178 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:36,178 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:36,997 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:36,998 [INFO] conn.py:381 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:36,998 [INFO] conn.py:410 - connect - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:37,001 [INFO] conn.py:381 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: connecting to 192.168.18.200:9092 [('192.168.18.200', 9092) IPv4]
+2024-12-19 17:07:37,001 [INFO] conn.py:410 - connect - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connecting> [IPv4 ('192.168.18.200', 9092)]>: Connection complete.
+2024-12-19 17:07:37,001 [INFO] conn.py:919 - close - <BrokerConnection node_id=bootstrap-0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 
+2024-12-19 17:07:37,006 [INFO] conn.py:919 - close - <BrokerConnection node_id=0 host=192.168.18.200:9092 <connected> [IPv4 ('192.168.18.200', 9092)]>: Closing connection. 

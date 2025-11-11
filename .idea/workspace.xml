@@ -4,7 +4,68 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f6025925-48ca-40aa-a7de-6dc7c47c8995" name="Changes" comment="Initial commit" />
+    <list default="true" id="1adf39bb-7019-464e-8fd7-eba09de5cc18" name="Changes" comment="add file">
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/python_crawler_processing.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/collect_mp.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/douyin_util.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/dy_cookies.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/dy_cookies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/dy_cookies_v2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/dy_session.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/help.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/libs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/libs/douyin.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/libs/stealth.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/mp_douyin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/mp_douyin_v2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/search_douyin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/search_douyin_shop.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/douyin/unity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/niumei/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/niumei/mp_niumei.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/niumei/mp_niumei_bl.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/logs/info.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/mp_sina_h5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/mp_sina_wb.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/test2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/sina/test_json.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/toutiao/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/toutiao/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/toutiao/mp_toutiao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/help.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/libs/stealth.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/mp_xiaohs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/test2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/xhs_cookies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/xhs/xhs_session.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/app/util/util.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/config.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/libs/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/libs/cookies.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/libs/zhihu.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/log/log_20251110_173011.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/log/zhihu_crawler.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihuThread_test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihuToDB.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihuToDB_v0.2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihuToDB_v0.3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/zhihu_cookies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/collect_mp/zhihu/zhihu_crawl_status.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,6 +96,9 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -50,17 +114,83 @@
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/PycharmProjects/python-crawler-processing",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+    "last_opened_file_path": "D:/python_crawler_processing",
+    "settings.editor.selected.configurable": "fileTemplates"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\python_crawler_processing" />
       <recent name="D:\PycharmProjects\python-crawler-processing" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\python_crawler_processing\collect_mp\zhihu" />
+      <recent name="D:\python_crawler_processing\collect_mp\zhihu\libs" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="mp_zhihuToDB_v0.3" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_crawler_processing" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/collect_mp/zhihu" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/collect_mp/zhihu/mp_zhihuToDB_v0.3.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Autodetect">
+      <module name="python_crawler_processing" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <module name="python_crawler_processing" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.mp_zhihuToDB_v0.3" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -72,7 +202,7 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f6025925-48ca-40aa-a7de-6dc7c47c8995" name="Changes" comment="" />
+      <changelist id="1adf39bb-7019-464e-8fd7-eba09de5cc18" name="Changes" comment="add file" />
       <created>1754891000898</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />

@@ -1,0 +1,417 @@
+2025-11-11 14:17:28 MediaCrawler INFO (util.py:248) - 日志文件已创建: log\zhihu_crawler.log
+2025-11-11 14:17:28 MediaCrawler INFO (util.py:249) - 日志配置来自: config.ini
+2025-11-11 14:17:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:162) - [ZhihuCrawler.init_connection_pool] Database connection pool initialized successfully
+2025-11-11 14:17:30 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:1028) - [ZhihuCrawler.create_zhihu_client] Begin create zhihu API client ...
+2025-11-11 14:17:30 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:399) - [ZhihuCrawler.pong] Begin to pong zhihu...
+2025-11-11 14:17:31 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:405) - [ZhihuCrawler.pong] Ping zhihu successfully
+2025-11-11 14:17:31 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:1030) - [ZhihuCrawler.start] Zhihu跳转到搜索页面获取搜索页面的Cookies，该过程需要5秒左右
+2025-11-11 14:17:37 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:1036) - [ZhihuCrawler.start] Zhihu已获取搜索页面的Cookies.successfully
+2025-11-11 14:17:37 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:883) - [ZhihuCrawler.search] Begin search zhihu keywords
+2025-11-11 14:17:37 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:899) - [ZhihuCrawler.search] Current search keyword: 中国石化
+2025-11-11 14:17:37 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 1
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:18
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 18 content_ids, 10 already exist
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1969069815906961401 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1966991463117223272 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1961810566323605750 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1956864217756984648 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1954673467740886411 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1954584891544045437 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1948309452521477974 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1943330479102236342 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1942089436176311087 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1941953437127390484 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 8 content items to process
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1971517194614609618
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1970622043243418126
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1963620020820111386
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1960475775464628388
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1956011765298075171
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1951925672625837451
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1942218612036319084
+2025-11-11 14:17:39 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1942144927594189593
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1960475775464628388 to buffer, current buffer size: 1
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1960475775464628388
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1963620020820111386 to buffer, current buffer size: 2
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1963620020820111386
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1971517194614609618 to buffer, current buffer size: 3
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1971517194614609618
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1942218612036319084 to buffer, current buffer size: 4
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1942218612036319084
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1951925672625837451 to buffer, current buffer size: 5
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1951925672625837451
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1942144927594189593 to buffer, current buffer size: 6
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1942144927594189593
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1956011765298075171 to buffer, current buffer size: 7
+2025-11-11 14:17:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1956011765298075171
+2025-11-11 14:17:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1970622043243418126 to buffer, current buffer size: 8
+2025-11-11 14:17:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1970622043243418126
+2025-11-11 14:17:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 6 seconds before next batch
+2025-11-11 14:17:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 2
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:18
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 18 content_ids, 18 already exist
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1970084005018842046 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1967615060273771216 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1949426149034787459 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1942284896669237364 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1941166848990246177 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1934666905278482104 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1934666882734092300 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1934666880456585450 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1934666874890739924 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1925921466215534727 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1915320397722779901 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1912987372179689610 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1907378962319008203 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1899505116488376570 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1894513335304692852 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1891041590170075513 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1890311529863312214 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1888547627999666988 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 0 content items to process
+2025-11-11 14:17:49 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 4 seconds before next batch
+2025-11-11 14:17:53 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 3
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:14
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 14 content_ids, 13 already exist
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1951584898457502758 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1888530714544301409 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 31793241637 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 126013986252 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 123693159079 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 114771859323 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 113407398494 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1877856479916212224 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 75664547799 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1859889349656707072 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 61437497495 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1850501288812486656 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1840802627379662848 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 1 content items to process
+2025-11-11 14:17:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:51349443780
+2025-11-11 14:17:55 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:51349443780 to buffer, current buffer size: 9
+2025-11-11 14:17:55 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 51349443780
+2025-11-11 14:17:56 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 5 seconds before next batch
+2025-11-11 14:18:01 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 4
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:20
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 20 content_ids, 18 already exist
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 19772073936 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 2425880766 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 2206947788 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 6711753999 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1829460130133053440 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1829168127432339456 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1824212554148372480 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1824130508625408000 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1822678910908899329 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1822246513646125058 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 720934784 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1811838743847505921 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1806717819045416960 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3593056357 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1798726909934321664 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3542566123 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1786801462896123904 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3532575054 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 2 content items to process
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1863709494
+2025-11-11 14:18:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:8417796954
+2025-11-11 14:18:03 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:8417796954 to buffer, current buffer size: 10
+2025-11-11 14:18:03 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1863709494 to buffer, current buffer size: 11
+2025-11-11 14:18:03 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 8417796954
+2025-11-11 14:18:03 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1863709494
+2025-11-11 14:18:03 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 5 seconds before next batch
+2025-11-11 14:18:08 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 5
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:20
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 20 content_ids, 13 already exist
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1893319199406936373 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3522023325 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3501442061 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1772624967072624640 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1772298653807341569 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1772295923697541120 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1772280866678689792 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1771143116969480192 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3475352642 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1763947396424204288 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1764360248977309696 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1760617811091959810 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3455914468 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 7 content items to process
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1970639669973721867
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1970654857984713590
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1889683027560480961
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:33353098125
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:695255973
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3481940174
+2025-11-11 14:18:10 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3473577406
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1889683027560480961 to buffer, current buffer size: 12
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:695255973 to buffer, current buffer size: 13
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1889683027560480961
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 695255973
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1970654857984713590 to buffer, current buffer size: 14
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1970654857984713590
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3481940174 to buffer, current buffer size: 15
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3481940174
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1970639669973721867 to buffer, current buffer size: 16
+2025-11-11 14:18:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1970639669973721867
+2025-11-11 14:18:12 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3473577406 to buffer, current buffer size: 17
+2025-11-11 14:18:12 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3473577406
+2025-11-11 14:18:22 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:33353098125 to buffer, current buffer size: 18
+2025-11-11 14:18:22 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 33353098125
+2025-11-11 14:18:22 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 4 seconds before next batch
+2025-11-11 14:18:26 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 6
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:19
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 19 content_ids, 17 already exist
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 95752457440 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3514025762 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3512843477 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3505208656 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 693987610 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3443080654 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1754259306663514112 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1746970975009173504 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3409774257 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3404886754 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1737491291951415296 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3388700962 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3374904247 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3366909817 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1730175131379585025 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3358300762 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3349854444 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 2 content items to process
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3448316279
+2025-11-11 14:18:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3353719164
+2025-11-11 14:18:30 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3448316279 to buffer, current buffer size: 19
+2025-11-11 14:18:30 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3448316279
+2025-11-11 14:18:32 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3353719164 to buffer, current buffer size: 20
+2025-11-11 14:18:32 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3353719164
+2025-11-11 14:18:32 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 2 seconds before next batch
+2025-11-11 14:18:34 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 7
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:18
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 18 content_ids, 17 already exist
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1723418619957047296 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1723039147189723136 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1723037250869456897 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1721660857145143297 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3293979931 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3291835869 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1708081882095464448 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1708385155297804288 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1708380017757732864 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1708203646054002688 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3288518767 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1707163143711825920 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 665933242 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1704813650664173568 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3276374204 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3266052815 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1700463409316036608 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 1 content items to process
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3276926978
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3276926978 to buffer, current buffer size: 21
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3276926978
+2025-11-11 14:18:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 2 seconds before next batch
+2025-11-11 14:18:38 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 8
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:17
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 17 content_ids, 3 already exist
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3519222832 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3316432537 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1697249070807261184 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 14 content items to process
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:661125866
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3239027835
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1682797840357855232
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3194603065
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3153909663
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1670845782046687232
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1664278810232205312
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1659237702636707840
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1657708525831761920
+2025-11-11 14:18:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1652328478077882370
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1657708525831761920 to buffer, current buffer size: 22
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1652328478077882370 to buffer, current buffer size: 23
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3028142800
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1657708525831761920
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1634223662688305152
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1652328478077882370
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1682797840357855232 to buffer, current buffer size: 24
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1633429514582716416
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1682797840357855232
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1664278810232205312 to buffer, current buffer size: 25
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3239027835 to buffer, current buffer size: 26
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1659237702636707840 to buffer, current buffer size: 27
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1670845782046687232 to buffer, current buffer size: 28
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1632762702283194368
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1664278810232205312
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3239027835
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1659237702636707840
+2025-11-11 14:18:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1670845782046687232
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1634223662688305152 to buffer, current buffer size: 29
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1634223662688305152
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3028142800 to buffer, current buffer size: 30
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3028142800
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1632762702283194368 to buffer, current buffer size: 31
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1632762702283194368
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1633429514582716416 to buffer, current buffer size: 32
+2025-11-11 14:18:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1633429514582716416
+2025-11-11 14:18:48 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3153909663 to buffer, current buffer size: 33
+2025-11-11 14:18:48 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3153909663
+2025-11-11 14:19:05 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:661125866 to buffer, current buffer size: 34
+2025-11-11 14:19:05 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 661125866
+2025-11-11 14:19:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3194603065 to buffer, current buffer size: 35
+2025-11-11 14:19:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3194603065
+2025-11-11 14:19:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 5 seconds before next batch
+2025-11-11 14:19:16 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 9
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:20
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 20 content_ids, 0 already exist
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 20 content items to process
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1631634174862893056
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1624420436502155264
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1623395145767981056
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2954221293
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1617162221565485056
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2926969938
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1615725932949426178
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:610000446
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2905258962
+2025-11-11 14:19:17 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2887175394
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1624420436502155264 to buffer, current buffer size: 36
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2830054494
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1624420436502155264
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1615725932949426178 to buffer, current buffer size: 37
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2807725487
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1615725932949426178
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1623395145767981056 to buffer, current buffer size: 38
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2807091227
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1623395145767981056
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1617162221565485056 to buffer, current buffer size: 39
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1585233526236086272
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1617162221565485056
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1631634174862893056 to buffer, current buffer size: 40
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2784955139
+2025-11-11 14:19:18 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1631634174862893056
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1585233526236086272 to buffer, current buffer size: 41
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2807091227 to buffer, current buffer size: 42
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1580975658489806848
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1585233526236086272
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1579861565658091521
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2807091227
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2887175394 to buffer, current buffer size: 43
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1579489643078238209
+2025-11-11 14:19:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2887175394
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2954221293 to buffer, current buffer size: 44
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1578804965752909824
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2954221293
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2830054494 to buffer, current buffer size: 45
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:583492943
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2830054494
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1579861565658091521 to buffer, current buffer size: 46
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1579861565658091521
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1580975658489806848 to buffer, current buffer size: 47
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1580975658489806848
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1579489643078238209 to buffer, current buffer size: 48
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1579489643078238209
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1578804965752909824 to buffer, current buffer size: 49
+2025-11-11 14:19:20 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1578804965752909824
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2807725487 to buffer, current buffer size: 50
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2807725487
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2784955139 to buffer, current buffer size: 51
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2784955139
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:610000446 to buffer, current buffer size: 52
+2025-11-11 14:19:21 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 610000446
+2025-11-11 14:19:23 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:583492943 to buffer, current buffer size: 53
+2025-11-11 14:19:23 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 583492943
+2025-11-11 14:19:27 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2926969938 to buffer, current buffer size: 54
+2025-11-11 14:19:27 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2926969938
+2025-11-11 14:19:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2905258962 to buffer, current buffer size: 55
+2025-11-11 14:19:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2905258962
+2025-11-11 14:19:36 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 6 seconds before next batch
+2025-11-11 14:19:42 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 10
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:19
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:261) - [ZhihuCrawler.batch_check_content_exists] Checked 19 content_ids, 4 already exist
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 1939277646514071492 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 28647486757 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3618495431 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:961) - [ZhihuCrawler.search] Content 3475342509 with keyword 中国石化 already exists, skip processing.
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:964) - [ZhihuCrawler.search] After filtering, 15 content items to process
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1970639462074647619
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1970654647954965521
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1900210922544403377
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:69054964839
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3596194401
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3530758887
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3455429960
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:3101780741
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:615666202
+2025-11-11 14:19:45 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2867050420
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1970639462074647619 to buffer, current buffer size: 56
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1574366742318714880
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1970639462074647619
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:615666202 to buffer, current buffer size: 57
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3596194401 to buffer, current buffer size: 58
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1970654647954965521 to buffer, current buffer size: 59
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2867050420 to buffer, current buffer size: 60
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2734677423
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 615666202
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1567816312457207808
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:1565459676577071104
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:863) - [ZhihuCrawler.process_content_item] Getting comments for content_id:2719406129
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3596194401
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1970654647954965521
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2867050420
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1900210922544403377 to buffer, current buffer size: 61
+2025-11-11 14:19:46 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1900210922544403377
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3455429960 to buffer, current buffer size: 62
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3455429960
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1574366742318714880 to buffer, current buffer size: 63
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1567816312457207808 to buffer, current buffer size: 64
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1574366742318714880
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1567816312457207808
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3101780741 to buffer, current buffer size: 65
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3101780741
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:1565459676577071104 to buffer, current buffer size: 66
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 1565459676577071104
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2719406129 to buffer, current buffer size: 67
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2719406129
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:2734677423 to buffer, current buffer size: 68
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 2734677423
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:69054964839 to buffer, current buffer size: 69
+2025-11-11 14:19:47 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 69054964839
+2025-11-11 14:19:48 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:872) - [ZhihuCrawler.process_content_item] Added content_id:3530758887 to buffer, current buffer size: 70
+2025-11-11 14:19:48 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:981) - [ZhihuCrawler.search] Successfully processed content_id: 3530758887
+2025-11-11 14:19:48 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:994) - [ZhihuCrawler.search] Sleeping for 5 seconds before next batch
+2025-11-11 14:19:53 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 11
+2025-11-11 14:19:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:19:54 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 11 for keyword '中国石化', empty page count: 1
+2025-11-11 14:19:58 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 12
+2025-11-11 14:19:59 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:19:59 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 12 for keyword '中国石化', empty page count: 2
+2025-11-11 14:20:01 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 13
+2025-11-11 14:20:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:02 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 13 for keyword '中国石化', empty page count: 3
+2025-11-11 14:20:08 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 14
+2025-11-11 14:20:08 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:08 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 14 for keyword '中国石化', empty page count: 4
+2025-11-11 14:20:11 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 15
+2025-11-11 14:20:12 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:12 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 15 for keyword '中国石化', empty page count: 5
+2025-11-11 14:20:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 16
+2025-11-11 14:20:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:19 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 16 for keyword '中国石化', empty page count: 6
+2025-11-11 14:20:24 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 17
+2025-11-11 14:20:25 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:25 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 17 for keyword '中国石化', empty page count: 7
+2025-11-11 14:20:27 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 18
+2025-11-11 14:20:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:28 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 18 for keyword '中国石化', empty page count: 8
+2025-11-11 14:20:33 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 19
+2025-11-11 14:20:33 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:33 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 19 for keyword '中国石化', empty page count: 9
+2025-11-11 14:20:40 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:906) - [ZhihuCrawler.search] search zhihu keyword: 中国石化, page: 20
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:911) - [ZhihuCrawler.search] Search contents counts:0
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:916) - [ZhihuCrawler.search] Empty page 20 for keyword '中国石化', empty page count: 10
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:924) - [ZhihuCrawler.search] Reached 10 consecutive empty pages for keyword '中国石化', marking as completed
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:815) - [ZhihuCrawler.flush_buffer] Flushing 70 records to database
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:720) - [ZhihuCrawler.batch_save_to_database] Successfully batch saved 70 records to database
+2025-11-11 14:20:41 MediaCrawler INFO (mp_zhihuToDB_v0.3.py:1014) - [ZhihuCrawler.search] Completed processing keyword: 中国石化, processed up to page: 19
