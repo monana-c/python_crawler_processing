@@ -24,7 +24,7 @@ from app.util.util import Kafka
 from app.util.util import logger
 from tenacity import retry, stop_after_attempt, wait_fixed
 from playwright.sync_api import BrowserContext, Page, sync_playwright,Cookie,BrowserType
-from help import convert_cookies,get_msToken,get_webid,ABogus,BrowserFingerprintGenerator
+from help_get import convert_cookies,get_msToken,get_webid,ABogus,BrowserFingerprintGenerator
 from fake_useragent import UserAgent
 ua = UserAgent()
 
@@ -149,7 +149,7 @@ class DouyinCrawler:
         response.encoding = 'utf-8'
         try:
             if response.text == "" or response.text == "blocked":
-                logger.error(f"request params incrr, response.text: {response.text}")
+                logger.error(f"request params incrr, response.text: {response}")
                 raise Exception("account blocked")
             return response.json()
         except json.decoder.JSONDecodeError as e:
@@ -162,7 +162,7 @@ class DouyinCrawler:
             search_channel: str = "aweme_general",#(综合:aweme_general|视频:aweme_video_web|用户:aweme_user_web|直播:aweme_live)
             sort_type: int = 2, #(0-综合，1-最多点赞，2-最新发布)
             publish_time: int = 1, #(0-不限，1-1天,7-一周,180-半年)
-            search_id: str = ""
+            # search_id: str = ""
     ):
         """
         DouYin Web Search API
@@ -186,7 +186,7 @@ class DouyinCrawler:
             'count': '15',
             'need_filter_settings': '1',
             'list_type': 'multi',
-            'search_id': search_id,
+            # 'search_id': search_id,
         }
         if sort_type != 0 or publish_time != 0:
             query_params["filter_selected"] = json.dumps({
@@ -222,7 +222,7 @@ class DouyinCrawler:
                     posts_res = self.search_info_by_keyword(keyword=keyword,
                                                                             offset=page * dy_limit_count - dy_limit_count,
                                                                             publish_time=1,
-                                                                            search_id=dy_search_id
+                                                                            # search_id=dy_search_id
                                                                             )
                     time.sleep(random.randint(1,5))
                 except RequestException as e:
@@ -603,32 +603,29 @@ class DouyinCrawler:
             exit(1)
 
 
-
-
-
-k = DouyinCrawler()
+# k = DouyinCrawler()
 #k.launch_browser()
-#s1 = ["河南 中石化 ","河南 中国石化 ","河南 中石油 ","河南 中国石油 "]
-#s1 = ["中石化 ","中国石化 "]
-s2 = ["油品质量问题","计量问题","服务问题","经验规范问题","油品安全、环境问题","便利店问题","设施问题"]
-#ss = [a+b for a in s1 for b in s2]
-s2 = ["小鹿妈妈"]
-#print (ss)
-k.start(keywords=s2,crawle_type="search",start_page=1,CRAWLER_MAX_NOTES_COUNT=100) #search
-#k.start(CREATOR_ID_LIST=["MS4wLjABAAAAYUDVULoDbaA8RchgWjwIIBVBccJQ0Xn5n0mzJfMIlQ8"],crawle_type="creators",CRAWLER_MAX_NOTES_COUNT=20) #Creator，userid在http中可以看到
+# #s1 = ["河南 中石化 ","河南 中国石化 ","河南 中石油 ","河南 中国石油 "]
+# #s1 = ["中石化 ","中国石化 "]
+# s2 = ["油品质量问题","计量问题","服务问题","经验规范问题","油品安全、环境问题","便利店问题","设施问题"]
+# #ss = [a+b for a in s1 for b in s2]
+# s2 = ["小鹿妈妈"]
+# #print (ss)
+# k.start(keywords=s2,crawle_type="search",start_page=1,CRAWLER_MAX_NOTES_COUNT=100) #search
+# #k.start(CREATOR_ID_LIST=["MS4wLjABAAAAYUDVULoDbaA8RchgWjwIIBVBccJQ0Xn5n0mzJfMIlQ8"],crawle_type="creators",CRAWLER_MAX_NOTES_COUNT=20) #Creator，userid在http中可以看到
 
-'''
+
 k = DouyinCrawler()
 k.launch_browser()
 print(k.pong())
-#print (k.cookie_str)
-#k.search(["大王叫我来巡山"])
-#print(k.get_aweme_detail('7483031481137237306'))
-#print(k.get_user_aweme_posts(sec_user_id='MS4wLjABAAAATJPY7LAlaa5X-c8uNdWkvz0jUGgpw4eeXIwu_8BhvqE',max_cursor="").get("has_more"))
-#print(k.get_all_user_aweme_posts(sec_user_id='MS4wLjABAAAATJPY7LAlaa5X-c8uNdWkvz0jUGgpw4eeXIwu_8BhvqE'))
-#print (k.get_aweme_comments(aweme_id="7480748459457367330",cursor=0))
-#print(k.get_creators_notes(['MS4wLjABAAAAYUDVULoDbaA8RchgWjwIIBVBccJQ0Xn5n0mzJfMIlQ8'],CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES=20))
-'''
+print (k.cookie_str)
+# k.search(["美妆"])
+# print(k.get_aweme_detail('7484497760004197689'))
+print(k.get_user_aweme_posts(sec_user_id='MS4wLjABAAAAg6hOVkoditeAYkvYhlZiNUQQK-LyAPjmot3rLBTBMDUGc7EevcXPoVDNbQD88dw4',max_cursor="").get("has_more"))
+# print(k.get_all_user_aweme_posts(sec_user_id='MS4wLjABAAAATJPY7LAlaa5X-c8uNdWkvz0jUGgpw4eeXIwu_8BhvqE'))
+# print (k.get_aweme_comments(aweme_id="7480748459457367330",cursor=0))
+# print(k.get_creators_notes(['MS4wLjABAAAAYUDVULoDbaA8RchgWjwIIBVBccJQ0Xn5n0mzJfMIlQ8'],CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES=20))
+
 
 
 

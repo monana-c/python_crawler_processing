@@ -1,0 +1,42 @@
+{
+  "新闻首页": {
+    "url": "https://m.163.com/touch/news",
+    "topicId": "BBM54PGAwangning",
+    "limit": 36
+  },
+  "财经首页": {
+    "url": "https://m.163.com/touch/money",
+    "topicId": "BA8EE5GMwangning",
+    "limit": 36
+  },
+  "汽车首页": {
+    "url": "https://m.163.com/touch/auto",
+    "topicId": "BA8DOPCSwangning",
+    "limit": 36
+  },
+  "网易号首页": {
+    "url": "https://m.163.com/touch/dy",
+    "topicId": "GJV1L47Mmaoyh",
+    "limit": 36
+  },
+  "旅游首页": {
+    "url": "https://m.163.com/touch/travel",
+    "topicId": "BEO4GINLwangning",
+    "limit": 36
+  },
+  "新闻国内": {
+    "url": "https://m.163.com/touch/news/sub/domestic",
+    "topicId": "BD29LPUBwangning",
+    "limit": 32
+  },
+  "汽车观察": {
+    "url": "https://m.163.com/touch/auto/sub/autoobservation",
+    "topicId": "DE0E57UJwangning",
+    "limit": 32
+  },
+  "网易号每日推荐": {
+    "url": "https://m.163.com/touch/dy/sub/dailyrec",
+    "topicId": "GK0RGTDPfengluzhe",
+    "limit": 32
+  }
+}

@@ -3,5 +3,55 @@
     "current_page": 20,
     "completed": true,
     "last_updated": "2025-11-11T14:20:41.368329"
+  },
+  "中国石油": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T10:55:43.455871"
+  },
+  "中石油": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T11:02:57.729489"
+  },
+  "中石化": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T11:07:18.442306"
+  },
+  "加油站": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T11:14:12.244197"
+  },
+  "石油": {
+    "current_page": 19,
+    "completed": true,
+    "last_updated": "2025-11-12T12:35:23.784568"
+  },
+  "石化": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T13:02:42.333035"
+  },
+  "中化": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T13:07:32.082281"
+  },
+  "海油": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T13:10:39.531396"
+  },
+  "中海油": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-12T13:14:25.302212"
+  },
+  "壳牌": {
+    "current_page": 20,
+    "completed": true,
+    "last_updated": "2025-11-24T16:18:13.667027"
   }
 }

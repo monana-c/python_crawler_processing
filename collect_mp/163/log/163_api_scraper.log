@@ -1,0 +1,402 @@
+2025-11-19 17:34:37 [INFO] \U0001f680 开始通过API爬取网易新闻
+2025-11-19 17:34:47 [INFO]  开始通过API爬取网易新闻
+2025-11-19 17:34:48 [ERROR] \u274c 获取文章列表失败 (https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/36-8.html): Expecting value: line 1 column 1 (char 0)
+2025-11-19 17:34:56 [INFO]  开始通过API爬取网易新闻
+2025-11-19 17:34:56 [ERROR]  获取文章列表失败 (https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/36-8.html): Expecting value: line 1 column 1 (char 0)
+2025-11-19 17:34:57 [ERROR]  获取文章列表失败 (https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/44-8.html): Expecting value: line 1 column 1 (char 0)
+2025-11-19 17:34:59 [ERROR]  获取文章列表失败 (https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/52-8.html): Expecting value: line 1 column 1 (char 0)
+2025-11-19 17:35:01 [ERROR]  获取文章列表失败 (https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/60-8.html): Expecting value: line 1 column 1 (char 0)
+2025-11-19 17:35:33 [INFO]  开始通过API爬取网易新闻
+2025-11-19 17:40:31 [INFO]  开始通过API爬取网易新闻
+2025-11-19 17:40:32 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/36-8.html 获取到 8 篇文章
+2025-11-19 17:40:33 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/44-8.html 获取到 8 篇文章
+2025-11-19 17:40:35 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/52-8.html 获取到 8 篇文章
+2025-11-19 17:40:36 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/60-8.html 获取到 8 篇文章
+2025-11-19 17:40:38 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/68-8.html 获取到 8 篇文章
+2025-11-19 17:40:43 [INFO]  开始通过API爬取网易新闻
+2025-11-19 17:40:44 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/36-8.html 获取到 8 篇文章
+2025-11-19 17:40:45 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/44-8.html 获取到 8 篇文章
+2025-11-19 17:40:46 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/52-8.html 获取到 8 篇文章
+2025-11-19 17:40:48 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/60-8.html 获取到 8 篇文章
+2025-11-19 17:40:49 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/68-8.html 获取到 8 篇文章
+2025-11-19 17:40:51 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/76-8.html 获取到 8 篇文章
+2025-11-19 17:40:53 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/84-8.html 获取到 8 篇文章
+2025-11-19 17:40:54 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/92-8.html 获取到 8 篇文章
+2025-11-19 17:40:56 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/100-8.html 获取到 8 篇文章
+2025-11-19 17:40:57 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/36-8.html 获取到 8 篇文章
+2025-11-19 17:40:59 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/44-8.html 获取到 8 篇文章
+2025-11-19 17:41:00 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/52-8.html 获取到 8 篇文章
+2025-11-19 17:41:02 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/60-8.html 获取到 8 篇文章
+2025-11-19 17:41:04 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/68-8.html 获取到 8 篇文章
+2025-11-19 17:41:06 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/76-8.html 获取到 8 篇文章
+2025-11-19 17:41:08 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/84-8.html 获取到 8 篇文章
+2025-11-19 17:41:09 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/92-8.html 获取到 8 篇文章
+2025-11-19 17:41:11 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/100-8.html 获取到 8 篇文章
+2025-11-19 17:41:13 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/36-8.html 获取到 8 篇文章
+2025-11-19 17:41:15 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/44-8.html 获取到 8 篇文章
+2025-11-19 17:41:17 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/52-8.html 获取到 8 篇文章
+2025-11-19 17:41:19 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/60-8.html 获取到 8 篇文章
+2025-11-19 17:41:20 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/68-8.html 获取到 8 篇文章
+2025-11-19 17:41:22 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/76-8.html 获取到 8 篇文章
+2025-11-19 17:41:24 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/84-8.html 获取到 8 篇文章
+2025-11-19 17:41:25 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/92-8.html 获取到 8 篇文章
+2025-11-19 17:41:27 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/100-8.html 获取到 8 篇文章
+2025-11-19 17:41:28 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/36-8.html 获取到 8 篇文章
+2025-11-19 17:41:30 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/44-8.html 获取到 8 篇文章
+2025-11-19 17:41:32 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/52-8.html 获取到 8 篇文章
+2025-11-19 17:41:33 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/60-8.html 获取到 8 篇文章
+2025-11-19 17:41:35 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/68-8.html 获取到 8 篇文章
+2025-11-19 17:41:37 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/76-8.html 获取到 8 篇文章
+2025-11-19 17:41:38 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/84-8.html 获取到 8 篇文章
+2025-11-19 17:41:40 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/92-8.html 获取到 8 篇文章
+2025-11-19 17:41:42 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/100-8.html 获取到 8 篇文章
+2025-11-19 17:41:44 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/36-8.html 获取到 8 篇文章
+2025-11-19 17:41:45 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/44-8.html 获取到 8 篇文章
+2025-11-19 17:41:47 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/52-8.html 获取到 8 篇文章
+2025-11-19 17:41:49 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/60-8.html 获取到 8 篇文章
+2025-11-19 17:41:50 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/68-8.html 获取到 8 篇文章
+2025-11-19 17:41:52 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/76-8.html 获取到 8 篇文章
+2025-11-19 17:41:54 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/84-8.html 获取到 8 篇文章
+2025-11-19 17:41:56 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/92-8.html 获取到 8 篇文章
+2025-11-19 17:41:57 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/100-8.html 获取到 8 篇文章
+2025-11-19 17:41:59 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/32-8.html 获取到 8 篇文章
+2025-11-19 17:42:01 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/40-8.html 获取到 8 篇文章
+2025-11-19 17:42:02 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/48-8.html 获取到 8 篇文章
+2025-11-19 17:42:04 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/56-8.html 获取到 8 篇文章
+2025-11-19 17:42:06 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/64-8.html 获取到 8 篇文章
+2025-11-19 17:42:08 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/72-8.html 获取到 8 篇文章
+2025-11-19 17:42:09 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/80-8.html 获取到 8 篇文章
+2025-11-19 17:42:11 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/88-8.html 获取到 8 篇文章
+2025-11-19 17:42:13 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/96-8.html 获取到 8 篇文章
+2025-11-19 17:42:14 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/32-8.html 获取到 8 篇文章
+2025-11-19 17:42:16 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/40-8.html 获取到 8 篇文章
+2025-11-19 17:42:18 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/48-8.html 获取到 8 篇文章
+2025-11-19 17:42:20 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/56-8.html 获取到 8 篇文章
+2025-11-19 17:42:21 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/64-8.html 获取到 8 篇文章
+2025-11-19 17:42:23 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/72-8.html 获取到 8 篇文章
+2025-11-19 17:42:25 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/80-8.html 获取到 8 篇文章
+2025-11-19 17:42:26 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/88-8.html 获取到 8 篇文章
+2025-11-19 17:42:28 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/96-8.html 获取到 8 篇文章
+2025-11-19 17:42:30 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/32-8.html 获取到 7 篇文章
+2025-11-19 17:42:32 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/40-8.html 获取到 8 篇文章
+2025-11-19 17:42:33 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/48-8.html 获取到 8 篇文章
+2025-11-19 17:42:35 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/56-8.html 获取到 8 篇文章
+2025-11-19 17:42:37 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/64-8.html 获取到 8 篇文章
+2025-11-19 17:42:39 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/72-8.html 获取到 8 篇文章
+2025-11-19 17:42:41 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/80-8.html 获取到 8 篇文章
+2025-11-19 17:42:42 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/88-8.html 获取到 8 篇文章
+2025-11-19 17:42:44 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/96-8.html 获取到 8 篇文章
+2025-11-19 17:42:45 [INFO] \u2705 检查到 52 个已存在的docid
+2025-11-19 17:42:48 [INFO] \u2705 成功获取文章 KEN87JE70514R9OJ 的内容
+2025-11-19 17:42:49 [INFO] \u2705 成功获取文章 KEN87JE70514R9OJ 的 1 条评论 (模式: partial)
+2025-11-19 17:42:53 [INFO] \u2705 成功获取文章 KEM8GMPS05504DOQ 的内容
+2025-11-19 17:42:55 [INFO] \u2705 成功获取文章 KEM8GMPS05504DOQ 的 32 条评论 (模式: partial)
+2025-11-19 17:42:57 [INFO] \u2705 成功获取文章 KEO39AOP0514R9OJ 的内容
+2025-11-19 17:42:58 [INFO] \u2705 成功获取文章 KEO39AOP0514R9OJ 的 11 条评论 (模式: partial)
+2025-11-19 17:43:00 [INFO] \u2705 成功获取文章 KEO3LL4U0001899O 的内容
+2025-11-19 17:43:02 [INFO] \u2705 成功获取文章 KEO3LL4U0001899O 的 13 条评论 (模式: partial)
+2025-11-19 17:43:04 [INFO] \u2705 成功获取文章 KENPH8F4053469M5 的内容
+2025-11-19 17:43:06 [INFO] \u2705 成功获取文章 KENPH8F4053469M5 的 3 条评论 (模式: partial)
+2025-11-19 17:43:08 [INFO] \u2705 成功获取文章 KENLPHVE0514D3UH 的内容
+2025-11-19 17:43:10 [INFO] \u2705 成功获取文章 KENLPHVE0514D3UH 的 26 条评论 (模式: partial)
+2025-11-19 17:43:11 [INFO] \u2705 成功获取文章 KENDGQNT00019B3E 的内容
+2025-11-19 17:43:14 [INFO] \u2705 成功获取文章 KENDGQNT00019B3E 的 17 条评论 (模式: partial)
+2025-11-19 17:43:16 [INFO] \u2705 成功获取文章 KENTC96S0514BE2Q 的内容
+2025-11-19 17:43:18 [INFO] \u2705 成功获取文章 KENTC96S0514BE2Q 的 40 条评论 (模式: partial)
+2025-11-19 17:43:20 [INFO] \u2705 成功获取文章 KENKJNG3053469LG 的内容
+2025-11-19 17:43:21 [INFO] \u2705 成功获取文章 KENKJNG3053469LG 的 4 条评论 (模式: partial)
+2025-11-19 17:43:23 [INFO] \u2705 成功获取文章 KEMLJTF70514EGPO 的内容
+2025-11-19 17:43:26 [INFO] \u2705 成功获取文章 KEMLJTF70514EGPO 的 36 条评论 (模式: partial)
+2025-11-19 17:43:27 [INFO] \u2705 成功获取文章 KEM9MJI9053469LG 的内容
+2025-11-19 17:43:30 [INFO] \u2705 成功获取文章 KEM9MJI9053469LG 的 28 条评论 (模式: partial)
+2025-11-19 17:43:32 [INFO] \u2705 成功获取文章 KELMJ24N051482MP 的内容
+2025-11-19 17:43:33 [INFO] \u2705 成功获取文章 KELMJ24N051482MP 的 6 条评论 (模式: partial)
+2025-11-19 17:43:35 [INFO] \u2705 成功获取文章 KEM19SJD0001899O 的内容
+2025-11-19 17:43:37 [INFO] \u2705 成功获取文章 KEM19SJD0001899O 的 7 条评论 (模式: partial)
+2025-11-19 17:43:39 [INFO] \u2705 成功获取文章 KELPLCKE053469LG 的内容
+2025-11-19 17:43:42 [INFO] \u2705 成功获取文章 KELPLCKE053469LG 的 49 条评论 (模式: partial)
+2025-11-19 17:43:44 [INFO] \u2705 成功获取文章 KELRVNCI055080L4 的内容
+2025-11-19 17:43:46 [INFO] \u2705 成功获取文章 KELRVNCI055080L4 的 35 条评论 (模式: partial)
+2025-11-19 17:43:48 [INFO] \u2705 成功获取文章 KEM5KSP70001899O 的内容
+2025-11-19 17:43:49 [INFO] \u2705 成功获取文章 KEM5KSP70001899O 的 7 条评论 (模式: partial)
+2025-11-19 17:43:51 [INFO] \u2705 成功获取文章 KELQURR70001899O 的内容
+2025-11-19 17:43:53 [INFO] \u2705 成功获取文章 KELQURR70001899O 的 18 条评论 (模式: partial)
+2025-11-19 17:43:55 [INFO] \u2705 成功获取文章 KELQ2KRN0001899O 的内容
+2025-11-19 17:43:57 [INFO] \u2705 成功获取文章 KELQ2KRN0001899O 的 24 条评论 (模式: partial)
+2025-11-19 17:43:59 [INFO] \u2705 成功获取文章 KEMBVPLH0001899O 的内容
+2025-11-19 17:44:01 [INFO] \u2705 成功获取文章 KEMBVPLH0001899O 的 20 条评论 (模式: partial)
+2025-11-19 17:44:03 [INFO] \u2705 成功获取文章 KEM5U9VT053469M5 的内容
+2025-11-19 17:44:05 [INFO] \u2705 成功获取文章 KEM5U9VT053469M5 的 32 条评论 (模式: partial)
+2025-11-19 17:44:06 [INFO] \u2705 成功批量插入 20 篇文章到数据库
+2025-11-19 17:44:06 [ERROR] \u274c 批量插入文章失败: 'gbk' codec can't encode character '\u2705' in position 0: illegal multibyte sequence
+2025-11-20 08:45:03 [INFO]  开始通过API爬取网易新闻
+2025-11-20 08:45:03 [ERROR]  没有获取到任何文章，程序退出
+2025-11-20 08:46:14 [INFO]  开始通过API爬取网易新闻
+2025-11-20 08:46:44 [INFO]  开始通过API爬取网易新闻
+2025-11-20 08:46:45 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/36-8.html 获取到 8 篇文章
+2025-11-20 08:46:46 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BBM54PGAwangning/44-8.html 获取到 8 篇文章
+2025-11-20 08:46:48 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/36-8.html 获取到 8 篇文章
+2025-11-20 08:46:49 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8EE5GMwangning/44-8.html 获取到 8 篇文章
+2025-11-20 08:46:51 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/36-8.html 获取到 8 篇文章
+2025-11-20 08:46:53 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BA8DOPCSwangning/44-8.html 获取到 8 篇文章
+2025-11-20 08:46:54 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/36-8.html 获取到 8 篇文章
+2025-11-20 08:46:56 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GJV1L47Mmaoyh/44-8.html 获取到 8 篇文章
+2025-11-20 08:46:58 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/36-8.html 获取到 8 篇文章
+2025-11-20 08:46:59 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BEO4GINLwangning/44-8.html 获取到 8 篇文章
+2025-11-20 08:47:01 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/32-8.html 获取到 8 篇文章
+2025-11-20 08:47:03 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/40-8.html 获取到 8 篇文章
+2025-11-20 08:47:04 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/BD29LPUBwangning/48-8.html 获取到 8 篇文章
+2025-11-20 08:47:06 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/32-8.html 获取到 8 篇文章
+2025-11-20 08:47:08 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/40-8.html 获取到 8 篇文章
+2025-11-20 08:47:10 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/DE0E57UJwangning/48-8.html 获取到 8 篇文章
+2025-11-20 08:47:11 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/32-8.html 获取到 8 篇文章
+2025-11-20 08:47:13 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/40-8.html 获取到 8 篇文章
+2025-11-20 08:47:15 [INFO] 从 https://m.163.com/touch/reconstruct/article/list/GK0RGTDPfengluzhe/48-8.html 获取到 8 篇文章
+2025-11-20 08:47:16 [INFO]  检查到 37 个已存在的docid
+2025-11-20 08:47:17 [INFO]  成功获取文章 KEO86JRN05561G0D 的内容
+2025-11-20 08:47:19 [INFO]  成功获取文章 KEO86JRN05561G0D 的 35 条评论 (模式: partial)
+2025-11-20 08:47:21 [INFO]  成功获取文章 KEOPJEJ6051492T3 的内容
+2025-11-20 08:47:23 [INFO]  成功获取文章 KEOPJEJ6051492T3 的 23 条评论 (模式: partial)
+2025-11-20 08:47:25 [INFO]  成功获取文章 KEO9VBGQ05561G0D 的内容
+2025-11-20 08:47:27 [INFO]  成功获取文章 KEO9VBGQ05561G0D 的 20 条评论 (模式: partial)
+2025-11-20 08:47:29 [INFO]  成功获取文章 KEOM0HBU0534P59R 的内容
+2025-11-20 08:47:32 [INFO]  成功获取文章 KEOM0HBU0534P59R 的 27 条评论 (模式: partial)
+2025-11-20 08:47:34 [INFO]  成功获取文章 KEOK68OC05561G0D 的内容
+2025-11-20 08:47:35 [INFO]  成功获取文章 KEOK68OC05561G0D 的 9 条评论 (模式: partial)
+2025-11-20 08:47:37 [INFO]  成功获取文章 KEOQSBTG0001899O 的内容
+2025-11-20 08:47:39 [INFO]  成功获取文章 KEOQSBTG0001899O 的 26 条评论 (模式: partial)
+2025-11-20 08:47:41 [INFO]  成功获取文章 KEOQTSPQ0001899O 的内容
+2025-11-20 08:47:42 [INFO]  成功获取文章 KEOQTSPQ0001899O 的 7 条评论 (模式: partial)
+2025-11-20 08:47:44 [INFO]  成功获取文章 KEOLS9TD05129QAF 的内容
+2025-11-20 08:47:46 [INFO]  成功获取文章 KEOLS9TD05129QAF 的 2 条评论 (模式: partial)
+2025-11-20 08:47:47 [INFO]  成功获取文章 KEOL9U7F05199NPP 的内容
+2025-11-20 08:47:50 [INFO]  成功获取文章 KEOL9U7F05199NPP 的 39 条评论 (模式: partial)
+2025-11-20 08:47:52 [INFO]  成功获取文章 KEOKU6TK0001899O 的内容
+2025-11-20 08:47:54 [INFO]  成功获取文章 KEOKU6TK0001899O 的 32 条评论 (模式: partial)
+2025-11-20 08:47:56 [INFO]  成功获取文章 KEO9B5MT0512B07B 的内容
+2025-11-20 08:47:58 [INFO]  成功获取文章 KEO9B5MT0512B07B 的 19 条评论 (模式: partial)
+2025-11-20 08:48:00 [INFO]  成功获取文章 KEOG28DH0512D1R0 的内容
+2025-11-20 08:48:03 [INFO]  成功获取文章 KEOG28DH0512D1R0 的 36 条评论 (模式: partial)
+2025-11-20 08:48:05 [INFO]  成功获取文章 KEOBKG99051492T3 的内容
+2025-11-20 08:48:07 [INFO]  成功获取文章 KEOBKG99051492T3 的 30 条评论 (模式: partial)
+2025-11-20 08:48:09 [INFO]  成功获取文章 KEOBLKVH053469LG 的内容
+2025-11-20 08:48:11 [INFO]  成功获取文章 KEOBLKVH053469LG 的 38 条评论 (模式: partial)
+2025-11-20 08:48:14 [INFO]  成功获取文章 KEO70AIF0512BN99 的内容
+2025-11-20 08:48:16 [INFO]  成功获取文章 KEO70AIF0512BN99 的 8 条评论 (模式: partial)
+2025-11-20 08:48:18 [INFO]  成功获取文章 KE11E06H0519DTSV 的内容
+2025-11-20 08:48:20 [INFO]  成功获取文章 KE11E06H0519DTSV 的 4 条评论 (模式: partial)
+2025-11-20 08:48:22 [INFO]  成功获取文章 KDTQ5EPU00258105 的内容
+2025-11-20 08:48:23 [INFO]  成功获取文章 KDTQ5EPU00258105 的 0 条评论 (模式: partial)
+2025-11-20 08:48:25 [INFO]  成功获取文章 KDTNTES505198NMR 的内容
+2025-11-20 08:48:27 [INFO]  成功获取文章 KDTNTES505198NMR 的 7 条评论 (模式: partial)
+2025-11-20 08:48:29 [INFO]  成功获取文章 KDTNFN2805198NMR 的内容
+2025-11-20 08:48:31 [INFO]  成功获取文章 KDTNFN2805198NMR 的 2 条评论 (模式: partial)
+2025-11-20 08:48:33 [INFO]  成功获取文章 KDSGCMNM0519875F 的内容
+2025-11-20 08:48:35 [INFO]  成功获取文章 KDSGCMNM0519875F 的 6 条评论 (模式: partial)
+2025-11-20 08:48:35 [INFO] 成功批量插入 20 篇文章到数据库
+2025-11-20 08:48:37 [INFO]  成功获取文章 KDR0MI7G051188EA 的内容
+2025-11-20 08:48:39 [INFO]  成功获取文章 KDR0MI7G051188EA 的 15 条评论 (模式: partial)
+2025-11-20 08:48:41 [INFO]  成功获取文章 KDR2A43D05390H81 的内容
+2025-11-20 08:48:43 [INFO]  成功获取文章 KDR2A43D05390H81 的 1 条评论 (模式: partial)
+2025-11-20 08:48:45 [INFO]  成功获取文章 KDQOM7O405198NMR 的内容
+2025-11-20 08:48:46 [INFO]  成功获取文章 KDQOM7O405198NMR 的 0 条评论 (模式: partial)
+2025-11-20 08:48:48 [INFO]  成功获取文章 KDQEK8IQ051188EA 的内容
+2025-11-20 08:48:50 [INFO]  成功获取文章 KDQEK8IQ051188EA 的 8 条评论 (模式: partial)
+2025-11-20 08:48:52 [INFO]  成功获取文章 KDP5SE0S0534A4SC 的内容
+2025-11-20 08:48:54 [INFO]  成功获取文章 KDP5SE0S0534A4SC 的 0 条评论 (模式: partial)
+2025-11-20 08:48:55 [INFO]  成功获取文章 KDPVHOCA00258105 的内容
+2025-11-20 08:48:57 [INFO]  成功获取文章 KDPVHOCA00258105 的 4 条评论 (模式: partial)
+2025-11-20 08:48:59 [INFO]  成功获取文章 KEH3D1SD0008856R 的内容
+2025-11-20 08:49:01 [INFO]  成功获取文章 KEH3D1SD0008856R 的 17 条评论 (模式: partial)
+2025-11-20 08:49:03 [INFO]  成功获取文章 KEJ2LN5H05278SVC 的内容
+2025-11-20 08:49:05 [INFO]  成功获取文章 KEJ2LN5H05278SVC 的 31 条评论 (模式: partial)
+2025-11-20 08:49:07 [INFO]  成功获取文章 KEJ0637O0527A0UJ 的内容
+2025-11-20 08:49:09 [INFO]  成功获取文章 KEJ0637O0527A0UJ 的 11 条评论 (模式: partial)
+2025-11-20 08:49:11 [INFO]  成功获取文章 KEIVNVRS0527D0EQ 的内容
+2025-11-20 08:49:13 [INFO]  成功获取文章 KEIVNVRS0527D0EQ 的 6 条评论 (模式: partial)
+2025-11-20 08:49:14 [INFO]  成功获取文章 KEIFCOGP0527DRNR 的内容
+2025-11-20 08:49:17 [INFO]  成功获取文章 KEIFCOGP0527DRNR 的 27 条评论 (模式: partial)
+2025-11-20 08:49:19 [INFO]  成功获取文章 KEIFAQEE0527EEP0 的内容
+2025-11-20 08:49:20 [INFO]  成功获取文章 KEIFAQEE0527EEP0 的 8 条评论 (模式: partial)
+2025-11-20 08:49:22 [INFO]  成功获取文章 KEIF7QND0527DRNR 的内容
+2025-11-20 08:49:25 [INFO]  成功获取文章 KEIF7QND0527DRNR 的 39 条评论 (模式: partial)
+2025-11-20 08:49:27 [INFO]  成功获取文章 KEIBIQL4052782VM 的内容
+2025-11-20 08:49:28 [INFO]  成功获取文章 KEIBIQL4052782VM 的 15 条评论 (模式: partial)
+2025-11-20 08:49:30 [INFO]  成功获取文章 KEIB4SC10527D0EQ 的内容
+2025-11-20 08:49:32 [INFO]  成功获取文章 KEIB4SC10527D0EQ 的 2 条评论 (模式: partial)
+2025-11-20 08:49:34 [INFO]  成功获取文章 KEI9G9000527WCRH 的内容
+2025-11-20 08:49:36 [INFO]  成功获取文章 KEI9G9000527WCRH 的 1 条评论 (模式: partial)
+2025-11-20 08:49:38 [INFO]  成功获取文章 KEIAIT5E0527D0EQ 的内容
+2025-11-20 08:49:40 [INFO]  成功获取文章 KEIAIT5E0527D0EQ 的 15 条评论 (模式: partial)
+2025-11-20 08:49:42 [INFO]  成功获取文章 KEIA651M0527D0EQ 的内容
+2025-11-20 08:49:44 [INFO]  成功获取文章 KEIA651M0527D0EQ 的 9 条评论 (模式: partial)
+2025-11-20 08:49:46 [INFO]  成功获取文章 KEI9M6R5052787B0 的内容
+2025-11-20 08:49:47 [INFO]  成功获取文章 KEI9M6R5052787B0 的 0 条评论 (模式: partial)
+2025-11-20 08:49:49 [INFO]  成功获取文章 KEI9M4RQ052787B0 的内容
+2025-11-20 08:49:52 [INFO]  成功获取文章 KEI9M4RQ052787B0 的 12 条评论 (模式: partial)
+2025-11-20 08:49:52 [INFO] 成功批量插入 20 篇文章到数据库
+2025-11-20 08:49:54 [INFO]  成功获取文章 KEB3S7S80547ESEH 的内容
+2025-11-20 08:49:55 [INFO]  成功获取文章 KEB3S7S80547ESEH 的 4 条评论 (模式: partial)
+2025-11-20 08:49:57 [INFO]  成功获取文章 KEHTDIV805278OFG 的内容
+2025-11-20 08:49:59 [INFO]  成功获取文章 KEHTDIV805278OFG 的 0 条评论 (模式: partial)
+2025-11-20 08:50:00 [INFO]  成功获取文章 KEC1LDMJ0001899O 的内容
+2025-11-20 08:50:02 [INFO]  成功获取文章 KEC1LDMJ0001899O 的 0 条评论 (模式: partial)
+2025-11-20 08:50:03 [INFO]  成功获取文章 KED1F17D0519D3V1 的内容
+2025-11-20 08:50:05 [INFO]  成功获取文章 KED1F17D0519D3V1 的 20 条评论 (模式: partial)
+2025-11-20 08:50:07 [INFO]  成功获取文章 KEAD6L8D0519DDQ2 的内容
+2025-11-20 08:50:10 [INFO]  成功获取文章 KEAD6L8D0519DDQ2 的 20 条评论 (模式: partial)
+2025-11-20 08:50:12 [INFO]  成功获取文章 KE6PJLSK0534A4SC 的内容
+2025-11-20 08:50:14 [INFO]  成功获取文章 KE6PJLSK0534A4SC 的 34 条评论 (模式: partial)
+2025-11-20 08:50:16 [INFO]  从评论链接提取到新的docid: AD8RSGSU050835RB
+2025-11-20 08:50:16 [INFO]  成功提取视频 VAD8RSGSU 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674106c32e5d892afa4021835ffcf4429600c20b217a0022492d2da87dfda82f04892b14251ce2631a37373f63255b67f033ad6c6229132ff11df8c88aa6b1f200e5991832f84ba197652dfe3aa47d85212acc243ce9c117cbf667549a6ef4d6ea299182c970aaa7f5a4f7f4097758cac3d.m3u8
+2025-11-20 08:50:18 [INFO]  成功获取文章 AD8RSGSU050835RB 的 8 条评论 (模式: partial)
+2025-11-20 08:50:20 [INFO]  成功获取文章 KE68KAAM0534B9EY 的内容
+2025-11-20 08:50:22 [INFO]  成功获取文章 KE68KAAM0534B9EY 的 37 条评论 (模式: partial)
+2025-11-20 08:50:24 [INFO]  成功获取文章 KE5IDMH60511ABV6 的内容
+2025-11-20 08:50:26 [INFO]  成功获取文章 KE5IDMH60511ABV6 的 35 条评论 (模式: partial)
+2025-11-20 08:50:28 [INFO]  成功获取文章 KE5AOU60051181GK 的内容
+2025-11-20 08:50:30 [INFO]  成功获取文章 KE5AOU60051181GK 的 52 条评论 (模式: partial)
+2025-11-20 08:50:32 [INFO]  成功获取文章 KE4EMVOR0534A4SC 的内容
+2025-11-20 08:50:34 [INFO]  成功获取文章 KE4EMVOR0534A4SC 的 34 条评论 (模式: partial)
+2025-11-20 08:50:36 [INFO]  成功获取文章 KE4CO0LP0553H12T 的内容
+2025-11-20 08:50:38 [INFO]  成功获取文章 KE4CO0LP0553H12T 的 35 条评论 (模式: partial)
+2025-11-20 08:50:40 [INFO]  成功获取文章 KE49Q7MU0553SSPA 的内容
+2025-11-20 08:50:42 [INFO]  成功获取文章 KE49Q7MU0553SSPA 的 52 条评论 (模式: partial)
+2025-11-20 08:50:44 [INFO]  从评论链接提取到新的docid: ED5UOHO9050835RB
+2025-11-20 08:50:44 [INFO]  成功提取视频 VED5UOHO9 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674406e0325725b854809088e1a93c3936d80119b73b56b51dc37eb2fe222fe50a01ae5988e30e58ee0b9536258d398423b18ec27196ebb4b9bdd49fb527804235ad3a7c5b11553204b930f2446536723ad9a2e5d6d0a717b383ad50ea2f161f36b8e394f25541c1c885a994f9530a2d52b.m3u8
+2025-11-20 08:50:47 [INFO]  成功获取文章 ED5UOHO9050835RB 的 25 条评论 (模式: partial)
+2025-11-20 08:50:49 [INFO]  成功获取文章 KE3O30AR0553A9Z2 的内容
+2025-11-20 08:50:51 [INFO]  成功获取文章 KE3O30AR0553A9Z2 的 31 条评论 (模式: partial)
+2025-11-20 08:50:53 [INFO]  成功获取文章 KEOH5B5M0514CFC7 的内容
+2025-11-20 08:50:54 [INFO]  成功获取文章 KEOH5B5M0514CFC7 的 0 条评论 (模式: partial)
+2025-11-20 08:50:56 [INFO]  成功获取文章 KEOGH7GO0530WJIN 的内容
+2025-11-20 08:50:57 [INFO]  成功获取文章 KEOGH7GO0530WJIN 的 0 条评论 (模式: partial)
+2025-11-20 08:50:59 [INFO]  成功获取文章 KEOGD7JM05129QAF 的内容
+2025-11-20 08:51:01 [INFO]  成功获取文章 KEOGD7JM05129QAF 的 3 条评论 (模式: partial)
+2025-11-20 08:51:03 [INFO]  成功获取文章 KEOFVM1R0512D3VJ 的内容
+2025-11-20 08:51:04 [INFO]  成功获取文章 KEOFVM1R0512D3VJ 的 4 条评论 (模式: partial)
+2025-11-20 08:51:06 [INFO]  成功获取文章 KEOFRBL00530QRMB 的内容
+2025-11-20 08:51:07 [INFO]  成功获取文章 KEOFRBL00530QRMB 的 0 条评论 (模式: partial)
+2025-11-20 08:51:08 [INFO] 成功批量插入 20 篇文章到数据库
+2025-11-20 08:51:09 [INFO]  成功获取文章 KEOFQHHN0514EGPO 的内容
+2025-11-20 08:51:11 [INFO]  成功获取文章 KEOFQHHN0514EGPO 的 0 条评论 (模式: partial)
+2025-11-20 08:51:13 [INFO]  成功获取文章 KEOF9QRV0512D3VJ 的内容
+2025-11-20 08:51:15 [INFO]  成功获取文章 KEOF9QRV0512D3VJ 的 6 条评论 (模式: partial)
+2025-11-20 08:51:17 [INFO]  成功获取文章 KEOF0IH305129QAF 的内容
+2025-11-20 08:51:18 [INFO]  成功获取文章 KEOF0IH305129QAF 的 0 条评论 (模式: partial)
+2025-11-20 08:51:20 [INFO]  成功获取文章 KEODBCUI0534A4SC 的内容
+2025-11-20 08:51:22 [INFO]  成功获取文章 KEODBCUI0534A4SC 的 2 条评论 (模式: partial)
+2025-11-20 08:51:24 [INFO]  成功获取文章 KEOCUIHH051497H3 的内容
+2025-11-20 08:51:25 [INFO]  成功获取文章 KEOCUIHH051497H3 的 0 条评论 (模式: partial)
+2025-11-20 08:51:27 [INFO]  成功获取文章 KEOCR9F005198R91 的内容
+2025-11-20 08:51:28 [INFO]  成功获取文章 KEOCR9F005198R91 的 0 条评论 (模式: partial)
+2025-11-20 08:51:30 [INFO]  成功获取文章 KEOCR8SS0530WJIN 的内容
+2025-11-20 08:51:32 [INFO]  成功获取文章 KEOCR8SS0530WJIN 的 0 条评论 (模式: partial)
+2025-11-20 08:51:34 [INFO]  成功获取文章 KEOCJLMF055040N3 的内容
+2025-11-20 08:51:35 [INFO]  成功获取文章 KEOCJLMF055040N3 的 0 条评论 (模式: partial)
+2025-11-20 08:51:37 [INFO]  成功获取文章 KEOCFTKO0514R9L4 的内容
+2025-11-20 08:51:39 [INFO]  成功获取文章 KEOCFTKO0514R9L4 的 2 条评论 (模式: partial)
+2025-11-20 08:51:40 [INFO]  成功获取文章 KEOC15VM0514TQ48 的内容
+2025-11-20 08:51:42 [INFO]  成功获取文章 KEOC15VM0514TQ48 的 0 条评论 (模式: partial)
+2025-11-20 08:51:44 [INFO]  成功获取文章 KEOC1CCF055040N3 的内容
+2025-11-20 08:51:45 [INFO]  成功获取文章 KEOC1CCF055040N3 的 0 条评论 (模式: partial)
+2025-11-20 08:51:47 [INFO]  成功获取文章 KELTPBK80514R9P4 的内容
+2025-11-20 08:51:49 [INFO]  成功获取文章 KELTPBK80514R9P4 的 28 条评论 (模式: partial)
+2025-11-20 08:51:51 [INFO]  成功获取文章 KEM22UUB0001899O 的内容
+2025-11-20 08:51:54 [INFO]  成功获取文章 KEM22UUB0001899O 的 57 条评论 (模式: partial)
+2025-11-20 08:51:56 [INFO]  成功获取文章 KELRG8F90514R9OJ 的内容
+2025-11-20 08:51:58 [INFO]  成功获取文章 KELRG8F90514R9OJ 的 32 条评论 (模式: partial)
+2025-11-20 08:52:00 [INFO]  成功获取文章 KELSF5D20519DFFO 的内容
+2025-11-20 08:52:01 [INFO]  成功获取文章 KELSF5D20519DFFO 的 0 条评论 (模式: partial)
+2025-11-20 08:52:03 [INFO]  成功获取文章 KELQ7V1G0001899O 的内容
+2025-11-20 08:52:06 [INFO]  成功获取文章 KELQ7V1G0001899O 的 39 条评论 (模式: partial)
+2025-11-20 08:52:07 [INFO]  成功获取文章 KELNC0EA051492T3 的内容
+2025-11-20 08:52:10 [INFO]  成功获取文章 KELNC0EA051492T3 的 31 条评论 (模式: partial)
+2025-11-20 08:52:12 [INFO]  成功获取文章 KEL6M1KU05345ARG 的内容
+2025-11-20 08:52:14 [INFO]  成功获取文章 KEL6M1KU05345ARG 的 38 条评论 (模式: partial)
+2025-11-20 08:52:16 [INFO]  成功获取文章 KELJJ6790514R9P4 的内容
+2025-11-20 08:52:18 [INFO]  成功获取文章 KELJJ6790514R9P4 的 29 条评论 (模式: partial)
+2025-11-20 08:52:20 [INFO]  成功获取文章 KELJLEFI0001899O 的内容
+2025-11-20 08:52:21 [INFO]  成功获取文章 KELJLEFI0001899O 的 0 条评论 (模式: partial)
+2025-11-20 08:52:21 [INFO] 成功批量插入 20 篇文章到数据库
+2025-11-20 08:52:23 [INFO]  成功获取文章 KELIVDIG0514D3UH 的内容
+2025-11-20 08:52:26 [INFO]  成功获取文章 KELIVDIG0514D3UH 的 37 条评论 (模式: partial)
+2025-11-20 08:52:28 [INFO]  成功获取文章 KELIA7400001899O 的内容
+2025-11-20 08:52:29 [INFO]  成功获取文章 KELIA7400001899O 的 0 条评论 (模式: partial)
+2025-11-20 08:52:31 [INFO]  成功获取文章 KEL4Q77B05561G0D 的内容
+2025-11-20 08:52:33 [INFO]  成功获取文章 KEL4Q77B05561G0D 的 30 条评论 (模式: partial)
+2025-11-20 08:52:35 [INFO]  成功获取文章 KELDH65I053469LG 的内容
+2025-11-20 08:52:38 [INFO]  成功获取文章 KELDH65I053469LG 的 46 条评论 (模式: partial)
+2025-11-20 08:52:40 [INFO]  成功获取文章 KEL7G86M051492T3 的内容
+2025-11-20 08:52:42 [INFO]  成功获取文章 KEL7G86M051492T3 的 48 条评论 (模式: partial)
+2025-11-20 08:52:44 [INFO]  成功获取文章 KEJHC3O10512B07B 的内容
+2025-11-20 08:52:47 [INFO]  成功获取文章 KEJHC3O10512B07B 的 33 条评论 (模式: partial)
+2025-11-20 08:52:49 [INFO]  成功获取文章 KEJRPDQO0512B07B 的内容
+2025-11-20 08:52:51 [INFO]  成功获取文章 KEJRPDQO0512B07B 的 57 条评论 (模式: partial)
+2025-11-20 08:52:53 [INFO]  从评论链接提取到新的docid: KBI6EALM050835RB
+2025-11-20 08:52:53 [INFO]  成功提取视频 VKBI6EALM 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674ade3d29d25f917e9dc55dd9a636c11236b8ca3c366dc90267541d41241049b6e0d5912a57f6d2fe6435c6acdc44cf7d959cd8de9dae8c28933189895ec09320c1039f90c88ab3b52582c8dd9fddc12a27b6eee57bb61a97a50d1a219e1d5b4e1e2cb618e1ad5bae2f7cf9f02c744b1eb.m3u8
+2025-11-20 08:52:55 [INFO]  成功获取文章 KBI6EALM050835RB 的 7 条评论 (模式: partial)
+2025-11-20 08:52:57 [INFO]  成功获取文章 KCDUL4NU0008856R 的内容
+2025-11-20 08:52:59 [INFO]  成功获取文章 KCDUL4NU0008856R 的 7 条评论 (模式: partial)
+2025-11-20 08:53:00 [INFO]  从评论链接提取到新的docid: KBEVRFQP050835RB
+2025-11-20 08:53:00 [INFO]  成功提取视频 VKBEVRFQP 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674b36bd6b83f529d837f851cf8d07e155705ce3d614f225199e4d539f5146943f8429e537a63ec4cae961ad7a22ecf8644a4353f5fd8d0b7e87730d60a9eb9891e51cfe16d7688d659f9439c997b400592d2b20249e110ea0397354e073827a9903dca55eec20752be5c36a5b028c8f74b.m3u8
+2025-11-20 08:53:03 [INFO]  成功获取文章 KBEVRFQP050835RB 的 17 条评论 (模式: partial)
+2025-11-20 08:53:04 [INFO]  成功获取文章 KCB6IKRF0008856R 的内容
+2025-11-20 08:53:07 [INFO]  成功获取文章 KCB6IKRF0008856R 的 27 条评论 (模式: partial)
+2025-11-20 08:53:09 [INFO]  成功获取文章 KC92QREA0008856R 的内容
+2025-11-20 08:53:11 [INFO]  成功获取文章 KC92QREA0008856R 的 32 条评论 (模式: partial)
+2025-11-20 08:53:13 [INFO]  成功获取文章 KC7NJO720008856R 的内容
+2025-11-20 08:53:14 [INFO]  成功获取文章 KC7NJO720008856R 的 7 条评论 (模式: partial)
+2025-11-20 08:53:16 [INFO]  从评论链接提取到新的docid: KB7DIMNI050835RB
+2025-11-20 08:53:16 [INFO]  成功提取视频 VKB7DIMNI 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674682b131f33bcb8f0febc188f271603f48c123344d88fe0688fe5eb1295f2bd466ff6e057930770064343bd8918d7366182109715863b7dd6f36fb5145928fcb2cd727bc38134d68477c216076d2d52788dc92ed5f0326b8d53550e8932d4659506b4a406299a4042d9ba796141409ef8.m3u8
+2025-11-20 08:53:18 [INFO]  成功获取文章 KB7DIMNI050835RB 的 24 条评论 (模式: partial)
+2025-11-20 08:53:20 [INFO]  从评论链接提取到新的docid: KB4FS28U050835RB
+2025-11-20 08:53:20 [INFO]  成功提取视频 VKB4FS28U 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674e062e2967246591b5e89c128125d4a916082d16f8417025818d4a90b224f619429b04c7c37bbfc97589841c9edb1c8d035356f05e1c7e95bb0e05b3cfc6053290de8d57ca32f6a77e0b611bc7be43f9b30c51ea32585cb9a183b3e41604d776ffc5bfaf502f326e39112c9d9c162eef5.m3u8
+2025-11-20 08:53:21 [INFO]  成功获取文章 KB4FS28U050835RB 的 9 条评论 (模式: partial)
+2025-11-20 08:53:23 [INFO]  从评论链接提取到新的docid: KB28PJLJ050835RB
+2025-11-20 08:53:23 [INFO]  成功提取视频 VKB28PJLJ 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674541fb93e55698034dff7ef6f94e348fe8d02f7bfae37c60e193c1bafbf939e8e58d4865ec30c46f1e44abb2548d458bf6388359d00052562ba31310f9506c1cc61ff39a217ce01d703a2213c1fb94a862bd65c47f41c3dae68d813698fd07376074185059b101b8a37c99aa544023c3c.m3u8
+2025-11-20 08:53:25 [INFO]  成功获取文章 KB28PJLJ050835RB 的 2 条评论 (模式: partial)
+2025-11-20 08:53:26 [INFO]  成功获取文章 KBTI1SV7000884MM 的内容
+2025-11-20 08:53:28 [INFO]  成功获取文章 KBTI1SV7000884MM 的 36 条评论 (模式: partial)
+2025-11-20 08:53:30 [INFO]  成功获取文章 KBRGF87G0008856R 的内容
+2025-11-20 08:53:32 [INFO]  成功获取文章 KBRGF87G0008856R 的 15 条评论 (模式: partial)
+2025-11-20 08:53:33 [INFO]  成功获取文章 KBPHMPQH0008856R 的内容
+2025-11-20 08:53:36 [INFO]  成功获取文章 KBPHMPQH0008856R 的 33 条评论 (模式: partial)
+2025-11-20 08:53:37 [INFO]  成功获取文章 KBOEPRKK0008856R 的内容
+2025-11-20 08:53:39 [INFO]  成功获取文章 KBOEPRKK0008856R 的 31 条评论 (模式: partial)
+2025-11-20 08:53:40 [INFO] 成功批量插入 20 篇文章到数据库
+2025-11-20 08:53:41 [INFO]  成功获取文章 KBK93LA40008856R 的内容
+2025-11-20 08:53:43 [INFO]  成功获取文章 KBK93LA40008856R 的 41 条评论 (模式: partial)
+2025-11-20 08:53:45 [INFO]  成功获取文章 KBJP3FAH0008856R 的内容
+2025-11-20 08:53:47 [INFO]  成功获取文章 KBJP3FAH0008856R 的 30 条评论 (模式: partial)
+2025-11-20 08:53:49 [INFO]  成功获取文章 KBHMO6390008856R 的内容
+2025-11-20 08:53:50 [INFO]  成功获取文章 KBHMO6390008856R 的 3 条评论 (模式: partial)
+2025-11-20 08:53:52 [INFO]  成功获取文章 KBHA244B0008856R 的内容
+2025-11-20 08:53:54 [INFO]  成功获取文章 KBHA244B0008856R 的 32 条评论 (模式: partial)
+2025-11-20 08:53:56 [INFO]  从评论链接提取到新的docid: KAHKPGO0050835RB
+2025-11-20 08:53:56 [INFO]  成功提取视频 VKAHKPGO0 的 contentUrl: http://flv0.bn.netease.com/458689497f8a067473cc69c5bbbe1b66749ee42ae7ea5200bc61ba2d6d8eef9a9c912e7b475114dd305a1c9ba32f9496122a7936bfad8e2e6da14f696d18503969ae8add6416adb22415536ad479632e11a90624b26ce04e7da3ece75fd6cd3c16030bcbe420f8f3fe418c32d64379bcc885886112f3c07f.m3u8
+2025-11-20 08:53:57 [INFO]  成功获取文章 KAHKPGO0050835RB 的 0 条评论 (模式: partial)
+2025-11-20 08:53:59 [INFO]  从评论链接提取到新的docid: KAGJO358050835RB
+2025-11-20 08:53:59 [INFO]  成功提取视频 VKAGJO358 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674cc1c681e89ab937b8a2d0a7052b4123005abb654c9540b84a979e64e4c4a7cc5841465d0bff853211749487828dcbbc314bd3ef9418cdedbba1fdf8a19a9e75060b601c3c763a1ae71b924afdf741d9d59614808640feb791c698d732c60909668dea2b2383495d3d158a40fc8e9b2d7.m3u8
+2025-11-20 08:54:00 [INFO]  成功获取文章 KAGJO358050835RB 的 2 条评论 (模式: partial)
+2025-11-20 08:54:02 [INFO]  成功获取文章 KBBJ2GMQ0008856R 的内容
+2025-11-20 08:54:04 [INFO]  成功获取文章 KBBJ2GMQ0008856R 的 31 条评论 (模式: partial)
+2025-11-20 08:54:06 [INFO]  从评论链接提取到新的docid: KAARH8UO050835RB
+2025-11-20 08:54:06 [INFO]  成功提取视频 VKAARH8UO 的 contentUrl: http://flv0.bn.netease.com/458689497f8a0674415428391847e5c45de27cd6e199e40098e7781dd286dfc4e3da341d0416d1baaa6ee0dd602f3417bb14561e835a6bab017d5843f6a4aa42b8c5d65b08819f7be15cb75e6fe61d3efaf83c16c23fca122e99a49575619d55a50daf2784df5c44646329f896e5fa2494299bb0e99dd9a5.m3u8
+2025-11-20 08:54:08 [INFO]  成功获取文章 KAARH8UO050835RB 的 9 条评论 (模式: partial)
+2025-11-20 08:54:09 [INFO]  成功获取文章 KB0Q8F3O0008856R 的内容
+2025-11-20 08:54:11 [INFO]  成功获取文章 KB0Q8F3O0008856R 的 17 条评论 (模式: partial)
+2025-11-20 08:54:12 [INFO]  成功获取文章 KAUFR08H000884ML 的内容
+2025-11-20 08:54:15 [INFO]  成功获取文章 KAUFR08H000884ML 的 21 条评论 (模式: partial)
+2025-11-20 08:54:16 [INFO]  成功获取文章 KAR1I4PK000884MM 的内容
+2025-11-20 08:54:18 [INFO]  成功获取文章 KAR1I4PK000884MM 的 33 条评论 (模式: partial)
+2025-11-20 08:54:20 [INFO]  成功获取文章 KEO6M7CS0541B8SE 的内容
+2025-11-20 08:54:22 [INFO]  成功获取文章 KEO6M7CS0541B8SE 的 1 条评论 (模式: partial)
+2025-11-20 08:54:24 [INFO]  成功获取文章 KEO4B6FK05568PWL 的内容
+2025-11-20 08:54:25 [INFO]  成功获取文章 KEO4B6FK05568PWL 的 0 条评论 (模式: partial)
+2025-11-20 08:54:27 [INFO]  成功获取文章 KEO207800556DRFN 的内容
+2025-11-20 08:54:29 [INFO]  成功获取文章 KEO207800556DRFN 的 1 条评论 (模式: partial)
+2025-11-20 08:54:30 [INFO]  成功获取文章 KENLABBE055682JI 的内容
+2025-11-20 08:54:32 [INFO]  成功获取文章 KENLABBE055682JI 的 8 条评论 (模式: partial)
+2025-11-20 08:54:33 [INFO] 成功批量插入 15 篇文章到数据库
+2025-11-20 08:54:33 [INFO]  所有文章处理完成

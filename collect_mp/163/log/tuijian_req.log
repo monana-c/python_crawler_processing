@@ -1,0 +1,49 @@
+2025-11-19 10:46:25 [INFO] \U0001f680 程序开始执行
+2025-11-19 10:46:25 [INFO] \U0001f680 begin process page 0
+2025-11-19 10:46:26 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:26 [WARNING] \u26a0\ufe0f page_num=0 获取为空数据，跳过
+2025-11-19 10:46:26 [INFO] \U0001f680 begin process page 1
+2025-11-19 10:46:26 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:26 [WARNING] \u26a0\ufe0f page_num=1 获取为空数据，跳过
+2025-11-19 10:46:26 [INFO] \U0001f680 begin process page 2
+2025-11-19 10:46:26 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:26 [WARNING] \u26a0\ufe0f page_num=2 获取为空数据，跳过
+2025-11-19 10:46:26 [INFO] \U0001f680 begin process page 3
+2025-11-19 10:46:27 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:27 [WARNING] \u26a0\ufe0f page_num=3 获取为空数据，跳过
+2025-11-19 10:46:27 [INFO] \U0001f680 begin process page 4
+2025-11-19 10:46:27 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:27 [WARNING] \u26a0\ufe0f page_num=4 获取为空数据，跳过
+2025-11-19 10:46:27 [INFO] \U0001f680 begin process page 5
+2025-11-19 10:46:28 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:28 [WARNING] \u26a0\ufe0f page_num=5 获取为空数据，跳过
+2025-11-19 10:46:28 [INFO] \U0001f680 begin process page 6
+2025-11-19 10:46:28 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:46:28 [WARNING] \u26a0\ufe0f page_num=6 获取为空数据，跳过
+2025-11-19 10:46:28 [INFO] \U0001f680 begin process page 7
+2025-11-19 10:49:18 [INFO] \U0001f680 程序开始执行
+2025-11-19 10:49:18 [INFO] \U0001f680 begin process page 0
+2025-11-19 10:49:19 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:19 [WARNING] \u26a0\ufe0f page_num=0 获取为空数据，跳过
+2025-11-19 10:49:19 [INFO] \U0001f680 begin process page 1
+2025-11-19 10:49:19 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:19 [WARNING] \u26a0\ufe0f page_num=1 获取为空数据，跳过
+2025-11-19 10:49:19 [INFO] \U0001f680 begin process page 2
+2025-11-19 10:49:20 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:20 [WARNING] \u26a0\ufe0f page_num=2 获取为空数据，跳过
+2025-11-19 10:49:20 [INFO] \U0001f680 begin process page 3
+2025-11-19 10:49:20 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:20 [WARNING] \u26a0\ufe0f page_num=3 获取为空数据，跳过
+2025-11-19 10:49:20 [INFO] \U0001f680 begin process page 4
+2025-11-19 10:49:20 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:20 [WARNING] \u26a0\ufe0f page_num=4 获取为空数据，跳过
+2025-11-19 10:49:20 [INFO] \U0001f680 begin process page 5
+2025-11-19 10:49:21 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:21 [WARNING] \u26a0\ufe0f page_num=5 获取为空数据，跳过
+2025-11-19 10:49:21 [INFO] \U0001f680 begin process page 6
+2025-11-19 10:49:21 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:21 [WARNING] \u26a0\ufe0f page_num=6 获取为空数据，跳过
+2025-11-19 10:49:21 [INFO] \U0001f680 begin process page 7
+2025-11-19 10:49:22 [ERROR] \u274c 请求失败: 404 Client Error: Not Found for url: https://m.163.com/touch/recommend/v2/1-0-10-0.do?offset=0&limit=10&headLimit=3&tailLimit=2
+2025-11-19 10:49:22 [WARNING] \u26a0\ufe0f page_num=7 获取为空数据，跳过
+2025-11-19 10:49:22 [INFO] \U0001f680 begin process page 8

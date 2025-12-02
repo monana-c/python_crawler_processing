@@ -21,7 +21,7 @@ from app.util.util import Kafka
 #from app.util.util import logger
 from tenacity import retry, stop_after_attempt, wait_fixed
 from playwright.sync_api import BrowserContext, Page, sync_playwright,Cookie
-from help import sign,get_search_id,convert_cookies
+from help_xhs import sign,get_search_id,convert_cookies
 import logging
 import logging.config
 from fake_useragent import UserAgent
@@ -767,8 +767,16 @@ class XhsCrawler:
             "search_id": search_id,
             "sort": sort,
             "note_type": note_type,
+            "ext_flags": [],
+            "geo": "",
+            "image_formats": [
+                "jpg",
+                "webp",
+                "avif"
+            ]
         }
-        return self.post(uri, data)
+        req = self.post(uri, data)
+        return req
 
     def pong(self) -> bool:
         """
@@ -926,7 +934,7 @@ def main():
                 '众诚连锁']
     keywords =['中国石化']
     '''
-    keywords = ["油品质量","计量问题","服务问题","经验规范","油品安全、环境","便利店问题","设施问题"]
+    keywords = ["油品质量"]
     #keywords = ['6019f737000000000101c334']
 
     p = XhsCrawler()

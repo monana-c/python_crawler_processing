@@ -1,0 +1,40 @@
+{
+  "content_type":"video",
+  "aid": aid,
+  "bvid": bvid,
+  "author": author,
+  "author_id": mid,
+  "content_title": title,
+  "content_url": arcurl,
+  "description": description,
+  "pub_time": pubdate,
+  "content_tag": tag,
+  "data_volume": {
+    "play_counts": play,
+    "comment_count": review,
+    "favorites": favorites,
+    "like": like,
+    "danmaku": danmaku
+  },
+  "content_info": {
+    "duration": duration,
+    "bandwidth": ["data"]["dash"]["video"][i]["bandwidth"],
+    "videoUrl": ["data"]["dash"]["video"][i]["baseUrl"],
+    "audioUrl":["data"]["dash"]["audio"][i]["baseUrl"],
+    "width":["data"]["dash"]["video"][i]["width"],
+    "height": ["data"]["dash"]["video"][i]["height"]
+  },
+  "comment_list":[{
+        "comment_id":rpid,
+        "like_counts":like,
+        "repl_counts":rcount,
+        "pub_time":ctime,
+        "content":message,
+        "author_info":{
+        "authorid":mid,
+        "author_name":uname,
+        "author_sex":sex,
+        "author_ip":location
+}
+}]
+}

@@ -22,7 +22,7 @@ from app.util.util import Kafka
 from app.util.util import logger
 from tenacity import retry, stop_after_attempt, wait_fixed
 from playwright.sync_api import BrowserContext, Page, sync_playwright,Cookie,BrowserType
-from help import get_web_id,convert_cookies,get_a_bogus,get_msToken,get_webid
+from help_get import get_web_id,convert_cookies,get_a_bogus,get_msToken,get_webid
 from fake_useragent import UserAgent
 ua = UserAgent()
 

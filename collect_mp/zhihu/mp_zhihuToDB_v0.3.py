@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-
+import re
 import sys
 import os
 from typing import Dict, List, Optional, Union, Any
@@ -28,10 +28,9 @@ from app.util.util import logger
 from tenacity import retry, stop_after_attempt, wait_fixed
 
 '''
-    本版本添加“跳过已爬取关键词”功能，加了多线程爬取，连续空页跳过机制并记录关键词完成状态到json文件中
+    本版本添加"跳过已爬取关键词"功能，加了多线程爬取，连续空页跳过机制并记录关键词完成状态到json文件中
     数据缓存在列表后批量插入功能，另外所有配置信息都在config.ini中更改
 '''
-
 
 ZHIHU_SGIN_JS = None
 
@@ -101,11 +100,16 @@ class ZhihuCrawler:
 
         # 缓存配置
         self.data_buffer = []
-        self.batch_size = self.config.getint('crawler', 'batch_size', fallback=100)
-        self.buffer_lock = threading.Lock()
+        self.batch_size = self.config.getint('crawler', 'batch_size', fallback=50)  # 调整为50减少冲突
+        self.buffer_lock = threading.RLock()  # 改为可重入锁
+        self.db_lock = threading.Lock()  # 单独的数据库操作锁
 
         # 线程池配置
-        self.thread_pool_size = self.config.getint('crawler', 'thread_pool_size', fallback=10)
+        self.thread_pool_size = self.config.getint('crawler', 'thread_pool_size', fallback=5)  # 减少并发数
+
+        # 问题内容黑名单
+        self.problematic_contents = set()
+        self.load_problematic_contents()
 
         # 初始化数据库连接池
         self.init_connection_pool()
@@ -125,6 +129,32 @@ class ZhihuCrawler:
         else:
             logger.error(f"[ZhihuCrawler.cookies] {cookie_file} not found! ")
             exit(1)
+
+    def load_problematic_contents(self):
+        """加载问题内容黑名单"""
+        blacklist_file = "zhihu_problematic_contents.txt"
+        if os.path.exists(blacklist_file):
+            try:
+                with open(blacklist_file, 'r', encoding='utf-8') as f:
+                    for line in f:
+                        content_id = line.strip()
+                        if content_id:
+                            self.problematic_contents.add(content_id)
+                logger.info(
+                    f"[ZhihuCrawler.load_problematic_contents] Loaded {len(self.problematic_contents)} problematic contents")
+            except Exception as e:
+                logger.error(f"[ZhihuCrawler.load_problematic_contents] Error loading problematic contents: {e}")
+
+    def add_to_problematic_contents(self, content_id):
+        """添加内容到黑名单"""
+        self.problematic_contents.add(content_id)
+        blacklist_file = "zhihu_problematic_contents.txt"
+        try:
+            with open(blacklist_file, 'a', encoding='utf-8') as f:
+                f.write(f"{content_id}\n")
+            logger.info(f"[ZhihuCrawler.add_to_problematic_contents] Added {content_id} to problematic contents list")
+        except Exception as e:
+            logger.error(f"[ZhihuCrawler.add_to_problematic_contents] Error saving problematic contents: {e}")
 
     def load_crawl_status(self):
         """加载爬取状态"""
@@ -183,55 +213,6 @@ class ZhihuCrawler:
         """将连接返回连接池"""
         if self.connection_pool:
             self.connection_pool.putconn(conn)
-
-    # def create_table(self):
-    #     """
-    #     创建数据表
-    #     """
-    #     try:
-    #         conn = self.get_connection()
-    #         cursor = conn.cursor()
-    #
-    #         create_table_sql = f"""
-    #         CREATE TABLE IF NOT EXISTS {self.schema}.{self.table_name} (
-    #             id SERIAL PRIMARY KEY,
-    #             content_type VARCHAR(50),
-    #             content_id VARCHAR(100) NOT NULL,
-    #             content_title TEXT,
-    #             content_excerpt TEXT,
-    #             question_id VARCHAR(100),
-    #             content TEXT,
-    #             author_id VARCHAR(100),
-    #             author_name VARCHAR(200),
-    #             author_fanscount INTEGER DEFAULT 0,
-    #             comment_count INTEGER DEFAULT 0,
-    #             like_count INTEGER DEFAULT 0,
-    #             content_create TIMESTAMP,
-    #             content_update TIMESTAMP,
-    #             content_visits INTEGER DEFAULT 0,
-    #             comment_list JSONB,
-    #             collection_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    #             keyword VARCHAR(200),
-    #             created_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    #             UNIQUE(content_id, keyword)
-    #         );
-    #
-    #         -- 创建索引以提高查询性能
-    #         CREATE INDEX IF NOT EXISTS idx_zhihu_content_id ON {self.schema}.{self.table_name}(content_id);
-    #         CREATE INDEX IF NOT EXISTS idx_zhihu_keyword ON {self.schema}.{self.table_name}(keyword);
-    #         CREATE INDEX IF NOT EXISTS idx_zhihu_content_type ON {self.schema}.{self.table_name}(content_type);
-    #         CREATE INDEX IF NOT EXISTS idx_zhihu_author_id ON {self.schema}.{self.table_name}(author_id);
-    #         CREATE INDEX IF NOT EXISTS idx_zhihu_collection_time ON {self.schema}.{self.table_name}(collection_time);
-    #         """
-    #
-    #         cursor.execute(create_table_sql)
-    #         conn.commit()
-    #         cursor.close()
-    #         self.return_connection(conn)
-    #         logger.info("[ZhihuCrawler.create_table] Table created or already exists")
-    #
-    #     except Exception as e:
-    #         logger.error(f"[ZhihuCrawler.create_table] Create table error: {e}")
 
     def batch_check_content_exists(self, content_ids: List[str], keyword: str) -> Dict[str, bool]:
         """
@@ -555,17 +536,32 @@ class ZhihuCrawler:
         comments_list = []
         offset = ""
         limit = 20
+        processed_comment_ids = set()  # 用于跟踪已处理的一级评论ID
+        max_pages = 50  # 限制最大页数
 
         # 获取根评论
-        while True:
+        for page in range(max_pages):
+            logger.info(f"[ZhihuCrawler.get_all_comments] Processing page {page + 1} for content_id:{content_id}")
+
             try:
                 root_comments = self.get_root_comments_v5(content_id, content_type, limit, offset)
                 if not root_comments or 'data' not in root_comments:
                     break
 
+                # 检查是否有新评论
+                new_comments_found = False
                 for comment in root_comments['data']:
+                    comment_id = comment.get("id")
+
+                    # 如果评论ID已经处理过，跳过
+                    if comment_id in processed_comment_ids:
+                        continue
+
+                    new_comments_found = True
+                    processed_comment_ids.add(comment_id)
+
                     comment_data = {
-                        "id": comment.get("id"),
+                        "id": comment_id,
                         "content": comment.get("content", ""),
                         "comment_tag": comment.get("comment_tag", []),
                         "author": {
@@ -581,15 +577,28 @@ class ZhihuCrawler:
                     # 如果有子评论，获取子评论
                     if comment_data["child_comment_count"] > 0:
                         child_offset = ""
+                        processed_child_ids = set()  # 用于跟踪已处理的子评论ID
+
                         while True:
                             try:
                                 child_comments = self.get_child_comments_v5(comment["id"], limit, child_offset)
                                 if not child_comments or 'data' not in child_comments:
                                     break
 
+                                # 检查是否有新的子评论
+                                new_child_comments_found = False
                                 for child_comment in child_comments['data']:
+                                    child_comment_id = child_comment.get("id")
+
+                                    # 如果子评论ID已经处理过，跳过
+                                    if child_comment_id in processed_child_ids:
+                                        continue
+
+                                    new_child_comments_found = True
+                                    processed_child_ids.add(child_comment_id)
+
                                     child_comment_data = {
-                                        "id": child_comment.get("id"),
+                                        "id": child_comment_id,
                                         "content": child_comment.get("content", ""),
                                         "comment_tag": child_comment.get("comment_tag", []),
                                         "author": {
@@ -602,34 +611,36 @@ class ZhihuCrawler:
                                     }
                                     comment_data["child_comments"].append(child_comment_data)
 
-                                # 检查是否有更多子评论
-                                if child_comments.get('paging', {}).get('is_end', True):
+                                # 如果没有找到新的子评论，或者API指示结束，则跳出循环
+                                if not new_child_comments_found or child_comments.get('paging', {}).get('is_end', True):
                                     break
 
                                 # 从next URL中提取offset参数
                                 next_url = child_comments.get('paging', {}).get('next', "")
                                 child_offset = self.extract_offset_from_url(next_url)
 
-                                time.sleep(random.randint(1, 3))  # 防止请求过快
+                                time.sleep(random.randint(1, 3))
                             except Exception as e:
                                 logger.error(f"[ZhihuCrawler.get_all_comments] Error getting child comments: {e}")
                                 break
 
                     comments_list.append(comment_data)
 
-                # 检查是否有更多根评论
-                if root_comments.get('paging', {}).get('is_end', True):
+                # 如果没有找到新的评论，或者API指示结束，则跳出循环
+                if not new_comments_found or root_comments.get('paging', {}).get('is_end', True):
                     break
 
                 # 从next URL中提取offset参数
                 next_url = root_comments.get('paging', {}).get('next', "")
                 offset = self.extract_offset_from_url(next_url)
 
-                time.sleep(random.randint(1, 3))  # 防止请求过快
+                time.sleep(random.randint(1, 3))
             except Exception as e:
                 logger.error(f"[ZhihuCrawler.get_all_comments] Error getting root comments: {e}")
                 break
 
+        logger.info(
+            f"[ZhihuCrawler.get_all_comments] Completed. Total comments: {len(comments_list)} after {page + 1} pages")
         return comments_list
 
     def get_current_user_info(self):
@@ -658,6 +669,40 @@ class ZhihuCrawler:
         cookies = {cookie['name']: cookie['value'] for cookie in cookies}
         return cookies
 
+    def clean_html_content(self, html_content):
+        """
+        清洗HTML内容，移除所有HTML标签，只保留纯文本
+        Args:
+            html_content: 包含HTML标签的内容
+
+        Returns:
+            清洗后的纯文本内容
+        """
+        if not html_content or not isinstance(html_content, str):
+            return html_content
+
+        try:
+            # 使用BeautifulSoup解析HTML并提取文本
+            soup = BeautifulSoup(html_content, 'html.parser')
+            text_content = soup.get_text()
+
+            # 进一步清理：移除多余的空格和换行
+            text_content = re.sub(r'\s+', ' ', text_content).strip()
+
+            return text_content
+        except Exception as e:
+            logger.error(f"[ZhihuCrawler.clean_html_content] Error cleaning HTML content: {e}")
+            # 如果BeautifulSoup处理失败，使用正则表达式作为备选方案
+            try:
+                # 移除所有HTML标签
+                clean_text = re.sub(r'<[^>]+>', '', html_content)
+                # 移除多余的空格和换行
+                clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+                return clean_text
+            except Exception as e2:
+                logger.error(f"[ZhihuCrawler.clean_html_content] Fallback cleaning also failed: {e2}")
+                return html_content
+
     def batch_save_to_database(self, data_list):
         """
         批量保存数据到数据库
@@ -670,35 +715,115 @@ class ZhihuCrawler:
         if not data_list:
             return True
 
-        try:
-            conn = self.get_connection()
-            cursor = conn.cursor()
+        with self.db_lock:  # 使用数据库专用锁
+            try:
+                conn = self.get_connection()
+                cursor = conn.cursor()
 
-            insert_sql = f"""
-            INSERT INTO {self.schema}.{self.table_name} (
-                content_type, content_id, content_title, content_excerpt, question_id,
-                content, author_id, author_name, author_fanscount, comment_count,
-                like_count, content_create, content_update, content_visits, 
-                comment_list, collection_time, keyword
-            ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (content_id, keyword) 
-            DO UPDATE SET
-                content_title = EXCLUDED.content_title,
-                content_excerpt = EXCLUDED.content_excerpt,
-                content = EXCLUDED.content,
-                author_fanscount = EXCLUDED.author_fanscount,
-                comment_count = EXCLUDED.comment_count,
-                like_count = EXCLUDED.like_count,
-                content_update = EXCLUDED.content_update,
-                content_visits = EXCLUDED.content_visits,
-                comment_list = EXCLUDED.comment_list,
-                collection_time = EXCLUDED.collection_time
-            """
+                insert_sql = f"""
+                INSERT INTO {self.schema}.{self.table_name} (
+                    content_type, content_id, content_title, content_excerpt, question_id,
+                    content, author_id, author_name, author_fanscount, comment_count,
+                    like_count, content_create, content_update, content_visits, 
+                    comment_list, collection_time, keyword, websiteName, channelName, sourceType
+                ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                ON CONFLICT (content_id, keyword) 
+                DO UPDATE SET
+                    content_title = EXCLUDED.content_title,
+                    content_excerpt = EXCLUDED.content_excerpt,
+                    content = EXCLUDED.content,
+                    author_fanscount = EXCLUDED.author_fanscount,
+                    comment_count = EXCLUDED.comment_count,
+                    like_count = EXCLUDED.like_count,
+                    content_update = EXCLUDED.content_update,
+                    content_visits = EXCLUDED.content_visits,
+                    comment_list = EXCLUDED.comment_list,
+                    collection_time = EXCLUDED.collection_time
+                """
 
-            # 准备批量插入的数据
-            values = []
-            for data in data_list:
-                values.append((
+                # 准备批量插入的数据
+                values = []
+                for data in data_list:
+                    values.append((
+                        data.get('content_type'),
+                        data.get('content_id'),
+                        data.get('content_title'),
+                        data.get('content_excerpt'),
+                        data.get('question_id'),
+                        data.get('content'),
+                        data.get('author_id'),
+                        data.get('author_name'),
+                        data.get('author_fanscount'),
+                        data.get('comment_count'),
+                        data.get('like_count'),
+                        data.get('content_create'),
+                        data.get('content_update'),
+                        data.get('content_visits'),
+                        Json(data.get('comment_list', [])),
+                        data.get('collection_time'),
+                        data.get('keyword'),
+                        '知乎',  # websiteName
+                        '石油行业',  # channelName
+                        '社交平台'  # sourceType
+                    ))
+
+                # 使用executemany进行批量插入
+                cursor.executemany(insert_sql, values)
+                conn.commit()
+                cursor.close()
+                self.return_connection(conn)
+
+                logger.info(
+                    f"[ZhihuCrawler.batch_save_to_database] Successfully batch saved {len(data_list)} records to database")
+                return True
+
+            except Exception as e:
+                logger.error(f"[ZhihuCrawler.batch_save_to_database] Batch save to database error: {e}")
+                # 批量插入失败，尝试逐条插入
+                success_count = 0
+                for data in data_list:
+                    if self.save_to_database(data):
+                        success_count += 1
+                logger.info(
+                    f"[ZhihuCrawler.batch_save_to_database] Fallback: saved {success_count}/{len(data_list)} records individually")
+                return success_count > 0
+
+    def save_to_database(self, data):
+        """
+        将数据保存到PostgreSQL数据库
+        Args:
+            data: 要保存的数据字典
+
+        Returns:
+            bool: 保存成功返回True，失败返回False
+        """
+        with self.db_lock:  # 使用数据库专用锁
+            try:
+                conn = self.get_connection()
+                cursor = conn.cursor()
+
+                insert_sql = f"""
+                INSERT INTO {self.schema}.{self.table_name} (
+                    content_type, content_id, content_title, content_excerpt, question_id,
+                    content, author_id, author_name, author_fanscount, comment_count,
+                    like_count, content_create, content_update, content_visits, 
+                    comment_list, collection_time, keyword, websiteName, channelName, sourceType
+                ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                ON CONFLICT (content_id, keyword) 
+                DO UPDATE SET
+                    content_title = EXCLUDED.content_title,
+                    content_excerpt = EXCLUDED.content_excerpt,
+                    content = EXCLUDED.content,
+                    author_fanscount = EXCLUDED.author_fanscount,
+                    comment_count = EXCLUDED.comment_count,
+                    like_count = EXCLUDED.like_count,
+                    content_update = EXCLUDED.content_update,
+                    content_visits = EXCLUDED.content_visits,
+                    comment_list = EXCLUDED.comment_list,
+                    collection_time = EXCLUDED.collection_time
+                """
+
+                cursor.execute(insert_sql, (
                     data.get('content_type'),
                     data.get('content_id'),
                     data.get('content_title'),
@@ -715,94 +840,22 @@ class ZhihuCrawler:
                     data.get('content_visits'),
                     Json(data.get('comment_list', [])),
                     data.get('collection_time'),
-                    data.get('keyword')
+                    data.get('keyword'),
+                    '知乎',  # websiteName
+                    '石油行业',  # channelName
+                    '社交平台'  # sourceType
                 ))
 
-            # 使用executemany进行批量插入
-            cursor.executemany(insert_sql, values)
-            conn.commit()
-            cursor.close()
-            self.return_connection(conn)
+                conn.commit()
+                cursor.close()
+                self.return_connection(conn)
+                logger.info(
+                    f"[ZhihuCrawler.save_to_database] Successfully saved content {data.get('content_id')} to database")
+                return True
 
-            logger.info(
-                f"[ZhihuCrawler.batch_save_to_database] Successfully batch saved {len(data_list)} records to database")
-            return True
-
-        except Exception as e:
-            logger.error(f"[ZhihuCrawler.batch_save_to_database] Batch save to database error: {e}")
-            # 批量插入失败，尝试逐条插入
-            success_count = 0
-            for data in data_list:
-                if self.save_to_database(data):
-                    success_count += 1
-            logger.info(
-                f"[ZhihuCrawler.batch_save_to_database] Fallback: saved {success_count}/{len(data_list)} records individually")
-            return success_count > 0
-
-    def save_to_database(self, data):
-        """
-        将数据保存到PostgreSQL数据库
-        Args:
-            data: 要保存的数据字典
-
-        Returns:
-            bool: 保存成功返回True，失败返回False
-        """
-        try:
-            conn = self.get_connection()
-            cursor = conn.cursor()
-
-            insert_sql = f"""
-            INSERT INTO {self.schema}.{self.table_name} (
-                content_type, content_id, content_title, content_excerpt, question_id,
-                content, author_id, author_name, author_fanscount, comment_count,
-                like_count, content_create, content_update, content_visits, 
-                comment_list, collection_time, keyword
-            ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (content_id, keyword) 
-            DO UPDATE SET
-                content_title = EXCLUDED.content_title,
-                content_excerpt = EXCLUDED.content_excerpt,
-                content = EXCLUDED.content,
-                author_fanscount = EXCLUDED.author_fanscount,
-                comment_count = EXCLUDED.comment_count,
-                like_count = EXCLUDED.like_count,
-                content_update = EXCLUDED.content_update,
-                content_visits = EXCLUDED.content_visits,
-                comment_list = EXCLUDED.comment_list,
-                collection_time = EXCLUDED.collection_time
-            """
-
-            cursor.execute(insert_sql, (
-                data.get('content_type'),
-                data.get('content_id'),
-                data.get('content_title'),
-                data.get('content_excerpt'),
-                data.get('question_id'),
-                data.get('content'),
-                data.get('author_id'),
-                data.get('author_name'),
-                data.get('author_fanscount'),
-                data.get('comment_count'),
-                data.get('like_count'),
-                data.get('content_create'),
-                data.get('content_update'),
-                data.get('content_visits'),
-                Json(data.get('comment_list', [])),
-                data.get('collection_time'),
-                data.get('keyword')
-            ))
-
-            conn.commit()
-            cursor.close()
-            self.return_connection(conn)
-            logger.info(
-                f"[ZhihuCrawler.save_to_database] Successfully saved content {data.get('content_id')} to database")
-            return True
-
-        except Exception as e:
-            logger.error(f"[ZhihuCrawler.save_to_database] Save to database error: {e}")
-            return False
+            except Exception as e:
+                logger.error(f"[ZhihuCrawler.save_to_database] Save to database error: {e}")
+                return False
 
     def add_to_buffer(self, data):
         """
@@ -811,17 +864,52 @@ class ZhihuCrawler:
             data: 要缓存的数据
         """
         with self.buffer_lock:
+            current_size = len(self.data_buffer)
+            logger.info(
+                f"[ZhihuCrawler.add_to_buffer] Before add - Buffer size: {current_size}, Adding content_id: {data.get('content_id')}")
+
+            # 在添加前检查是否需要刷新
+            if current_size >= self.batch_size:
+                logger.info(f"[ZhihuCrawler.add_to_buffer] Buffer full ({current_size}), flushing before add")
+                self.flush_buffer()
+
+            # 添加数据到缓存
             self.data_buffer.append(data)
-            if len(self.data_buffer) >= self.batch_size:
+            new_size = len(self.data_buffer)
+            logger.info(
+                f"[ZhihuCrawler.add_to_buffer] After add - Buffer size: {new_size}, Added content_id: {data.get('content_id')}")
+
+            # 添加后再次检查是否需要刷新
+            if new_size >= self.batch_size:
+                logger.info(f"[ZhihuCrawler.add_to_buffer] Buffer reached batch size after add, flushing")
                 self.flush_buffer()
 
     def flush_buffer(self):
         """将缓存中的数据写入数据库"""
         with self.buffer_lock:
-            if self.data_buffer:
-                logger.info(f"[ZhihuCrawler.flush_buffer] Flushing {len(self.data_buffer)} records to database")
-                self.batch_save_to_database(self.data_buffer)
-                self.data_buffer.clear()
+            if not self.data_buffer:
+                logger.info("[ZhihuCrawler.flush_buffer] Buffer is empty, nothing to flush")
+                return
+
+            buffer_size = len(self.data_buffer)
+            logger.info(f"[ZhihuCrawler.flush_buffer] Starting to flush {buffer_size} records to database")
+
+            try:
+                # 复制当前缓冲区的数据，避免在保存过程中被修改
+                data_to_save = self.data_buffer.copy()
+                success = self.batch_save_to_database(data_to_save)
+
+                if success:
+                    # 只有保存成功后才清空缓冲区
+                    self.data_buffer.clear()
+                    logger.info(f"[ZhihuCrawler.flush_buffer] Successfully flushed {buffer_size} records")
+                else:
+                    logger.error(
+                        f"[ZhihuCrawler.flush_buffer] Failed to flush {buffer_size} records, keeping data in buffer")
+
+            except Exception as e:
+                logger.error(f"[ZhihuCrawler.flush_buffer] Error during flush: {e}")
+                # 发生异常时不清空缓冲区，避免数据丢失
 
     def process_content_item(self, content_item, keyword):
         """
@@ -833,6 +921,7 @@ class ZhihuCrawler:
         Returns:
             处理结果
         """
+        content_id = None
         try:
             # 提取基础信息
             if content_item.get("type") == "search_result":
@@ -844,6 +933,16 @@ class ZhihuCrawler:
                 content_type = obj.get('type')
                 content_id = obj.get('id')
 
+            logger.info(f"[ZhihuCrawler.process_content_item] Starting to process content_id:{content_id}")
+
+            # 检查是否在黑名单中
+            if content_id in self.problematic_contents:
+                logger.warning(f"[ZhihuCrawler.process_content_item] Skipping blacklisted content_id: {content_id}")
+                return {"success": True, "content_id": content_id, "skipped": True}
+
+            raw_content = obj.get('content','')
+            cleaned_content = self.clean_html_content(raw_content)
+
             # 构建数据字典
             data = {
                 'keyword': keyword,
@@ -852,7 +951,7 @@ class ZhihuCrawler:
                 'content_title': obj.get('title', ''),
                 'content_excerpt': obj.get('excerpt', ''),
                 'question_id': obj.get('question', {}).get('id') if obj.get('question') else None,
-                'content': obj.get('content', ''),
+                'content': cleaned_content,
                 'author_id': obj.get('author', {}).get('id', ''),
                 'author_name': obj.get('author', {}).get('name', ''),
                 'author_fanscount': obj.get('author', {}).get('follower_count', 0),
@@ -875,14 +974,17 @@ class ZhihuCrawler:
                 data['comment_list'] = []
 
             # 添加到缓存
+            logger.info(f"[ZhihuCrawler.process_content_item] Adding content_id:{content_id} to buffer")
             self.add_to_buffer(data)
-            logger.info(
-                f"[ZhihuCrawler.process_content_item] Added content_id:{content_id} to buffer, current buffer size: {len(self.data_buffer)}")
+            logger.info(f"[ZhihuCrawler.process_content_item] Successfully added content_id:{content_id} to buffer")
 
             return {"success": True, "content_id": content_id}
 
         except Exception as e:
-            logger.error(f"[ZhihuCrawler.process_content_item] Process content error:{e}")
+            logger.error(f"[ZhihuCrawler.process_content_item] Process content error for content_id:{content_id}: {e}")
+            # 如果是特定问题内容，添加到黑名单
+            if content_id == "3357805192":
+                self.add_to_problematic_contents(content_id)
             return {"success": False, "content_id": content_id, "error": str(e)}
 
     def search(self, keywords: list, start_page, CRAWLER_MAX_NOTES_COUNT) -> List[Any]:
@@ -980,18 +1082,26 @@ class ZhihuCrawler:
                             }
 
                             # 等待所有任务完成
+                            completed_count = 0
                             for future in as_completed(future_to_content):
                                 content_item = future_to_content[future]
+                                completed_count += 1
                                 try:
-                                    result = future.result()
+                                    result = future.result(timeout=300)  # 5分钟超时
                                     if result["success"]:
                                         logger.info(
-                                            f"[ZhihuCrawler.search] Successfully processed content_id: {result['content_id']}")
+                                            f"[ZhihuCrawler.search] Successfully processed content_id: {result['content_id']} ({completed_count}/{len(filtered_content_list)})")
                                     else:
                                         logger.error(
                                             f"[ZhihuCrawler.search] Failed to process content_id: {result['content_id']}, error: {result.get('error')}")
+                                except TimeoutError:
+                                    logger.error(f"[ZhihuCrawler.search] Timeout processing content_item")
                                 except Exception as e:
                                     logger.error(f"[ZhihuCrawler.search] Thread execution error: {e}")
+
+                        # 每批处理完成后强制刷新缓存
+                        logger.info(f"[ZhihuCrawler.search] Flushing buffer after processing batch")
+                        self.flush_buffer()
 
                         # 更新爬取状态
                         self.update_keyword_status(keyword, page - 1, completed=False)

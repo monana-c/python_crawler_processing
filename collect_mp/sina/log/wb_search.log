@@ -1,0 +1,2 @@
+2025-11-13 16:13:23 [INFO] [wb_search] 请求 URL: https://s.weibo.com/weibo，参数: {'q': '石油', 'Refer': 'topic_weibo', 'page': '2'}
+2025-11-13 16:15:46 [INFO] [wb_search] 请求 URL: https://s.weibo.com/weibo, 参数: {'q': '%E7%9F%B3%E6%B2%B9', 'Refer': 'topic_weibo', 'page': '2'}

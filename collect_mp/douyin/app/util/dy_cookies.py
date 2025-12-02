@@ -27,7 +27,7 @@ async def main():
 
         # 保存上下文数据
         print (context)
-        await save_storage(context, 'dy_session.pkl')
+        await save_storage(context, '../../dy_session.pkl')
         await browser.close()
 
 
